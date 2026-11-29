@@ -432,24 +432,6 @@
     "updatedAt": "2026-10-17T05:37:29+09:00"
   },
   {
-    "id": "coupang-2610-msi-gaming-notebook",
-    "title": "MSI 쿠팡 쿠가세 노트북 최대 27% 할인",
-    "platform": "COUPANG",
-    "category": "ELECTRONICS",
-    "startDate": "2026-10-12T00:00:00+09:00",
-    "endDate": "2026-10-26T23:59:59+09:00",
-    "discountRate": 27,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "MSI가 쿠팡 쿠가세(쿠팡 가전·디지털 세일)에 참여해 게이밍 노트북과 학업·업무용 노트북 등 34종을 할인 판매해요. 제품에 따라 최대 27%까지 할인받을 수 있고 행사는 10월 12일부터 26일까지 진행돼요. 정확한 할인율과 판매가는 제품별로 다르니 쿠팡 행사 페이지에서 확인하면 돼요.",
-    "affiliateUrl": "https://www.coupang.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.newstap.co.kr/news/articleView.html?idxno=335775",
-    "isActive": false,
-    "createdAt": "2026-10-16T05:39:26+09:00",
-    "updatedAt": "2026-10-16T05:39:26+09:00"
-  },
-  {
     "id": "shinhan-2610-iphone18-cashback",
     "title": "신한카드 아이폰 18 프로 시리즈 구매 최대 5만원 캐시백",
     "platform": "SHINHAN_CARD",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-11-28T20:15:07+09:00",
     "updatedAt": "2026-11-28T20:15:07+09:00"
+  },
+  {
+    "id": "ssg-2611-weekend-fresh-sale",
+    "title": "이마트 주말 장보기 할인전 딸기·한우·생활용품 특가",
+    "platform": "SSG",
+    "category": "FOOD",
+    "startDate": "2026-11-28T00:00:00+09:00",
+    "endDate": "2026-11-29T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "신세계포인트 적립 고객에게 딸기 500g 한 팩당 6,000원, 'KING 빠삭 후라이드 치킨' 4,000원 할인을 제공합니다. 국내산 냉장 삼겹살·목심은 100g당 2,280원에 판매되며, 브랜드 한우는 포인트 적립 시 30% 할인됩니다.",
+    "affiliateUrl": "https://www.ssg.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.thepowernews.co.kr/view.php?ud=202611290906145280de3f0aa1be_7",
+    "isActive": true,
+    "createdAt": "2026-11-29T12:12:45+09:00",
+    "updatedAt": "2026-11-29T12:12:45+09:00"
   }
 ]
