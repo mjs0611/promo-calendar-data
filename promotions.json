@@ -2956,18 +2956,18 @@
     "title": "무신사 무진장 26 겨울 블랙프라이데이",
     "platform": "MUSINSA",
     "category": "FASHION",
-    "startDate": "2026-11-22T00:00:00+09:00",
+    "startDate": "2026-11-20T00:00:00+09:00",
     "endDate": "2026-12-02T23:59:59+09:00",
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "무신사 '무진장 26 겨울 블랙프라이데이' 행사가 11월 22일부터 12월 2일까지 온라인과 전국 오프라인 매장에서 동시에 진행됩니다. 11일간 이어지는 이번 행사에서는 겨울 시즌 패션 아이템을 특별한 가격에 만나볼 수 있습니다. 티징 기간을 거쳐 본 행사로 전환되어 다양한 브랜드의 겨울 상품을 할인된 가격에 제공합니다.",
+    "description": "무신사 '무진장 26 겨울 블랙프라이데이' 오프라인 행사가 12월 2일 자정까지 이어져요. 전국 11개 스토어 매장에서 40여개 브랜드가 참여하는 '아우터 대전'과 팝업, 할인 행사를 진행해요. 지난 20~25일 엿새간 136만여 명이 방문하며 큰 인기를 끌었어요.",
     "affiliateUrl": "https://www.musinsa.com",
     "imageUrl": null,
-    "sourceUrl": "https://tnnews.co.kr/archives/299909",
+    "sourceUrl": "https://www.newspim.com/news/view/20261127000082",
     "isActive": true,
     "createdAt": "2026-11-20T12:19:42+09:00",
-    "updatedAt": "2026-11-24T16:21:07+09:00"
+    "updatedAt": "2026-11-29T16:13:58+09:00"
   },
   {
     "id": "baemin-2611-musinsa-lottegrs-burger",
@@ -3465,13 +3465,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "G마켓이 뷰티·디지털 등 주요 카테고리를 최대 78% 할인하는 블랙프라이데이 행사를 진행해요. 매일 전 카테고리에서 사용 가능한 7% 중복 할인 쿠폰을 지급하며, 구매 금액에 따라 최대 3만원까지 할인받을 수 있어요. 제휴카드로 결제 시 7% 추가 할인 혜택도 제공해요.",
+    "description": "G마켓이 뷰티·디지털 등 전 카테고리 상품을 최대 78% 할인하는 '블랙프라이데이' 행사를 진행해요. 매일 전 카테고리 중복 할인쿠폰 7%를 지급하며, 구매 금액에 따라 최대 3만원까지 할인받을 수 있어요. 제휴카드로 결제 시 7% 추가 할인 혜택도 제공해요.",
     "affiliateUrl": "https://www.gmarket.co.kr",
     "imageUrl": null,
     "sourceUrl": "https://www.newsquest.co.kr/news/articleView.html?idxno=305990",
     "isActive": true,
     "createdAt": "2026-11-27T12:10:19+09:00",
-    "updatedAt": "2026-11-28T12:13:32+09:00"
+    "updatedAt": "2026-11-29T16:13:58+09:00"
   },
   {
     "id": "oliveyoung-2611-doctor-g-black-snail",
@@ -3519,13 +3519,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "KB국민 마스터카드로 알리익스프레스에서 100달러 이상 결제 시 15달러 즉시 할인 혜택을 제공합니다. 11월 19일부터 12월 3일까지 진행되며, 해외직구 물품을 구매하는 고객에게 유리한 조건입니다.",
+    "description": "KB국민 마스터카드로 알리익스프레스에서 100달러 이상 결제 시 15달러 즉시 할인 혜택을 받을 수 있어요. 11월 19일부터 12월 3일까지 진행되는 이번 행사는 미국 블랙프라이데이 시즌에 맞춰 해외직구 부담을 줄여주는 프로모션이에요.",
     "affiliateUrl": "https://www.kbcard.com",
     "imageUrl": null,
     "sourceUrl": "https://www.dailypop.kr/news/articleView.html?idxno=105085",
     "isActive": true,
     "createdAt": "2026-11-28T16:14:43+09:00",
-    "updatedAt": "2026-11-28T16:14:43+09:00"
+    "updatedAt": "2026-11-29T16:13:58+09:00"
   },
   {
     "id": "oliveyoung-2611-olysale-december",
