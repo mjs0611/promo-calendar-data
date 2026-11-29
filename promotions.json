@@ -2497,7 +2497,7 @@
     "affiliateUrl": "https://www.coupang.com",
     "imageUrl": null,
     "sourceUrl": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261115_0003868576",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-15T12:12:20+09:00",
     "updatedAt": "2026-11-17T05:48:16+09:00"
   },
@@ -2515,7 +2515,7 @@
     "affiliateUrl": "https://www.lotteon.com",
     "imageUrl": null,
     "sourceUrl": "https://www.newspim.com/news/view/20261116000060",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-16T12:18:56+09:00",
     "updatedAt": "2026-11-16T16:15:06+09:00"
   },
@@ -2749,7 +2749,7 @@
     "affiliateUrl": "https://www.baemin.com",
     "imageUrl": null,
     "sourceUrl": "https://www.etnews.com/20261118000061",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-18T12:25:25+09:00",
     "updatedAt": "2026-11-18T12:25:25+09:00"
   },
@@ -2821,7 +2821,7 @@
     "affiliateUrl": "https://www.lotteon.com",
     "imageUrl": null,
     "sourceUrl": "https://www.techm.kr/news/articleView.html?idxno=157477",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-19T12:18:38+09:00",
     "updatedAt": "2026-11-19T12:18:38+09:00"
   },
@@ -3001,7 +3001,7 @@
     "affiliateUrl": "https://travel.naver.com",
     "imageUrl": null,
     "sourceUrl": "https://www.financialpost.co.kr/news/articleView.html?idxno=302155",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-20T16:15:41+09:00",
     "updatedAt": "2026-11-22T12:17:05+09:00"
   },
@@ -3271,7 +3271,7 @@
     "affiliateUrl": "https://www.coupang.com",
     "imageUrl": null,
     "sourceUrl": "https://www.thepublic.kr/news/articleViewAmp.html?idxno=328089",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-23T20:15:32+09:00",
     "updatedAt": "2026-11-24T16:21:07+09:00"
   },
@@ -3307,7 +3307,7 @@
     "affiliateUrl": "https://www.coupang.com",
     "imageUrl": null,
     "sourceUrl": "https://www.dailysmart.co.kr/news/articleView.html?idxno=133046",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-24T16:21:07+09:00",
     "updatedAt": "2026-11-24T16:21:07+09:00"
   },
@@ -3343,7 +3343,7 @@
     "affiliateUrl": "https://www.shinhan.com",
     "imageUrl": null,
     "sourceUrl": "https://www.kifuture.com/news/article.html?no=178595",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-25T20:17:57+09:00",
     "updatedAt": "2026-11-26T20:12:27+09:00"
   },
@@ -3511,7 +3511,7 @@
   },
   {
     "id": "kb-2611-aliexpress-blackfriday",
-    "title": "KB국민카드 알리익스프레스 블랙프라이데이 즉시 할인",
+    "title": "KB국민 마스터카드 알리익스프레스 100달러 구매 시 15달러 즉시 할인",
     "platform": "KB_CARD",
     "category": "SHOPPING",
     "startDate": "2026-11-19T00:00:00+09:00",
@@ -3519,13 +3519,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "KB국민 마스터카드로 알리익스프레스에서 100달러 이상 결제 시 15달러 즉시 할인 혜택을 받을 수 있어요. 11월 19일부터 12월 3일까지 진행되는 이번 행사는 미국 블랙프라이데이 시즌에 맞춰 해외직구 부담을 줄여주는 프로모션이에요.",
+    "description": "KB국민 마스터카드로 알리익스프레스에서 결제할 때 상품 금액이 100달러면 15달러를 즉시 할인받아요. 행사는 11월 19일부터 12월 3일까지 진행해요.",
     "affiliateUrl": "https://www.kbcard.com",
     "imageUrl": null,
     "sourceUrl": "https://www.dailypop.kr/news/articleView.html?idxno=105085",
     "isActive": true,
     "createdAt": "2026-11-28T16:14:43+09:00",
-    "updatedAt": "2026-11-29T16:13:58+09:00"
+    "updatedAt": "2026-11-30T05:41:04+09:00"
   },
   {
     "id": "oliveyoung-2611-olysale-december",
@@ -3595,7 +3595,7 @@
     "affiliateUrl": "https://www.ssg.com",
     "imageUrl": null,
     "sourceUrl": "https://www.thepowernews.co.kr/view.php?ud=202611290906145280de3f0aa1be_7",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-29T12:12:45+09:00",
     "updatedAt": "2026-11-29T12:12:45+09:00"
   }
