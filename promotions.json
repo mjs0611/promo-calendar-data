@@ -3001,7 +3001,7 @@
     "affiliateUrl": "https://www.coupang.com",
     "imageUrl": null,
     "sourceUrl": "https://www.financialpost.co.kr/news/articleView.html?idxno=302613",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-23T12:14:22+09:00",
     "updatedAt": "2026-11-23T20:15:32+09:00"
   },
