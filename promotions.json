@@ -720,24 +720,6 @@
     "updatedAt": "2026-10-25T20:15:46+09:00"
   },
   {
-    "id": "naver-2610-seoul-restaurant-week",
-    "title": "네이버페이 2026 서울레스토랑위크 50% 즉시 적립",
-    "platform": "NAVER",
-    "category": "FOOD",
-    "startDate": "2026-10-23T00:00:00+09:00",
-    "endDate": "2026-10-29T23:59:59+09:00",
-    "discountRate": 50,
-    "minSpend": null,
-    "maxDiscountAmount": 10000,
-    "description": "네이버페이로 2026 서울레스토랑위크 참여 음식점에서 Npay 커넥트 단말기로 결제하면 결제액의 50%를 즉시 적립해줘요. 적립은 1인당 한 번, 최대 1만원까지 가능하고 Npay QR결제나 페이스사인 결제에 적용돼요.",
-    "affiliateUrl": "https://pay.naver.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.tournews21.com/news/articleView.html?idxno=146523",
-    "isActive": false,
-    "createdAt": "2026-10-24T20:17:19+09:00",
-    "updatedAt": "2026-10-26T05:37:39+09:00"
-  },
-  {
     "id": "samsung-2611-baeknyeongage",
     "title": "백년가게 삼성카드 10% 청구할인",
     "platform": "SAMSUNG_CARD",
@@ -1240,24 +1222,6 @@
     "isActive": false,
     "createdAt": "2026-10-27T20:12:57+09:00",
     "updatedAt": "2026-10-28T05:42:32+09:00"
-  },
-  {
-    "id": "musinsa-2610-outer-festival",
-    "title": "무신사 2026 FW 아우터 페스티벌 최대 80% 할인",
-    "platform": "MUSINSA",
-    "category": "FASHION",
-    "startDate": "2026-10-26T00:00:00+09:00",
-    "endDate": "2026-10-29T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "800여 개 브랜드가 참여하는 2026 FW 시즌 신상품 및 아우터 할인 행사입니다. 헤비 다운, 코트, 숏패딩 등 다양한 아우터를 최대 80% 할인된 가격에 만나볼 수 있어요. 프리미엄, 트렌디, 데일리 라인별로 최대 30% 쿠폰팩 혜택도 함께 제공됩니다.",
-    "affiliateUrl": "https://www.musinsa.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.kmib.co.kr/article/20261027501460",
-    "isActive": false,
-    "createdAt": "2026-10-27T20:12:57+09:00",
-    "updatedAt": "2026-10-28T20:19:11+09:00"
   },
   {
     "id": "coupang-2611-wow-membersday",
@@ -3285,13 +3249,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "닥터지가 올리브영 온·오프라인 12월 올영세일에 참여해 '블랙 스네일' 기획세트를 최대 52% 할인해요. 신제품 크림 더블 기획세트는 51% 할인, 12월 4일 온라인몰 '오늘의 특가'에서는 52% 할인 혜택이 적용돼요. 닥터지 제품 3만원 이상 구매 시 12% 장바구니 쿠폰(최대 5000원)도 제공해요.",
+    "description": "닥터지 블랙 스네일 세트가 최대 52% 할인된 가격으로 판매되며, 12월 4일 온라인몰 '오늘의 특가'에서는 추가 할인이 적용돼요. 닥터지 제품 3만원 이상 구매 시 최대 5,000원 할인 쿠폰도 제공돼요.",
     "affiliateUrl": "https://www.oliveyoung.co.kr",
     "imageUrl": null,
-    "sourceUrl": "https://www.slist.kr/news/articleView.html?idxno=785473",
+    "sourceUrl": "https://www.bizwnews.com/news/articleView.html?idxno=153702",
     "isActive": true,
     "createdAt": "2026-11-28T12:13:32+09:00",
-    "updatedAt": "2026-11-28T12:13:32+09:00"
+    "updatedAt": "2026-12-02T16:21:22+09:00"
   },
   {
     "id": "naver-2611-jinair-student-coupon",
@@ -3598,5 +3562,41 @@
     "isActive": true,
     "createdAt": "2026-12-01T16:13:47+09:00",
     "updatedAt": "2026-12-01T16:13:47+09:00"
+  },
+  {
+    "id": "kurly-2612-holiday-market",
+    "title": "컬리 홀리데이마켓 연말 기획전 최대 74% 할인",
+    "platform": "KURLY",
+    "category": "SHOPPING",
+    "startDate": "2026-12-01T00:00:00+09:00",
+    "endDate": "2026-12-25T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "연말 파티와 선물용 상품 약 2,500종을 최대 74% 할인된 가격에 만나볼 수 있어요. 8만원 이상 구매 시 최대 1만5,000원, 5만원 이상 구매 시 최대 1만원 한도로 추가 할인 쿠폰이 제공돼요.",
+    "affiliateUrl": "https://www.kurly.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.bizwnews.com/news/articleView.html?idxno=153835",
+    "isActive": true,
+    "createdAt": "2026-12-02T16:21:22+09:00",
+    "updatedAt": "2026-12-02T16:21:22+09:00"
+  },
+  {
+    "id": "shinhan-2612-gochujang-chicken-tanggyoyo",
+    "title": "교촌치킨 땡겨요 신한 SOL트래블J·트립앤J 체크카드 12,000원 즉시 할인",
+    "platform": "SHINHAN_CARD",
+    "category": "FOOD",
+    "startDate": "2026-12-02T00:00:00+09:00",
+    "endDate": "2026-12-06T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "신한 SOL트래블J 체크카드와 SOL트립앤J 체크카드로 땡겨요PAY 카드간편결제를 이용하면 교촌치킨 주문 시 12,000원을 즉시 할인받을 수 있어요. 주문 금액이 2만원 이상이어야 하며, 1인당 1회만 참여할 수 있어요.",
+    "affiliateUrl": "https://www.shinhan.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.wikitree.co.kr/articles/1179673",
+    "isActive": true,
+    "createdAt": "2026-12-02T16:21:22+09:00",
+    "updatedAt": "2026-12-02T16:21:22+09:00"
   }
 ]
