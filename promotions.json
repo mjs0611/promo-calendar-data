@@ -3559,7 +3559,7 @@
     "affiliateUrl": null,
     "imageUrl": null,
     "sourceUrl": "https://www.youcandonews.com/news/articleView.html?idxno=22559",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-03T12:22:18+09:00",
     "updatedAt": "2026-12-03T12:22:18+09:00"
   },
@@ -3577,7 +3577,7 @@
     "affiliateUrl": null,
     "imageUrl": null,
     "sourceUrl": "https://www.ksw-news.com/news/articleView.html?idxno=3071311",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-03T12:22:18+09:00",
     "updatedAt": "2026-12-03T12:22:18+09:00"
   },
