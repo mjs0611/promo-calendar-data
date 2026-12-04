@@ -90,24 +90,6 @@
     "updatedAt": "2026-10-02T16:15:47+09:00"
   },
   {
-    "id": "kb-2610-japan-travel",
-    "title": "KB국민카드 일본 여행 혜택 (트래블러스 체크카드)",
-    "platform": "KB_CARD",
-    "category": "TRAVEL",
-    "startDate": "2026-10-01T00:00:00+09:00",
-    "endDate": "2026-10-31T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "KB국민 트래블러스 체크카드 마스터카드 고객이 일본에서 건당 1000엔 이상 첫 결제 시 스타벅스 500엔 할인 쿠폰을 받을 수 있어요. 일본 주요 3대 편의점 이용 시 최대 50% 캐시백, 돈키호테에서는 마스터카드 고객에게 최대 4000엔 상당의 혜택을 제공해요.",
-    "affiliateUrl": "https://www.kbcard.com",
-    "imageUrl": null,
-    "sourceUrl": "https://v.daum.net/v/6Yf4A3ae54?f=p",
-    "isActive": false,
-    "createdAt": "2026-10-03T20:17:34+09:00",
-    "updatedAt": "2026-10-05T12:15:22+09:00"
-  },
-  {
     "id": "shinhan-2610-lg-cashback",
     "title": "신한카드 LGE.COM 가전 캐시백",
     "platform": "SHINHAN_CARD",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-04T05:53:34+09:00",
     "updatedAt": "2026-12-04T05:53:34+09:00"
+  },
+  {
+    "id": "naver-2612-projectsleep-winter-appliance",
+    "title": "프로젝트슬립 네이버 겨울가전 기획전 10% 할인",
+    "platform": "NAVER",
+    "category": "LIVING",
+    "startDate": "2026-12-01T00:00:00+09:00",
+    "endDate": "2026-12-06T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "수면 전문 브랜드 프로젝트슬립이 네이버 겨울가전 기획전에 참여하여 12월 6일까지 10% 할인 쿠폰을 제공해요. 알림받기 시 추가 1,000원 할인 쿠폰도 받을 수 있으며, 보온 물주머니와 양면 수면안대 등 겨울철 필수 수면용품을 만나볼 수 있습니다.",
+    "affiliateUrl": "https://store.naver.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493549",
+    "isActive": true,
+    "createdAt": "2026-12-04T12:22:28+09:00",
+    "updatedAt": "2026-12-04T12:22:28+09:00"
   }
 ]
