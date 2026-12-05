@@ -3001,7 +3001,7 @@
     "affiliateUrl": "https://www.oliveyoung.co.kr",
     "imageUrl": null,
     "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=490364",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-26T16:17:09+09:00",
     "updatedAt": "2026-11-26T16:17:09+09:00"
   },
@@ -3091,7 +3091,7 @@
     "affiliateUrl": "https://www.oliveyoung.co.kr",
     "imageUrl": null,
     "sourceUrl": "https://www.bizwnews.com/news/articleView.html?idxno=153702",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-28T12:13:32+09:00",
     "updatedAt": "2026-12-02T16:21:22+09:00"
   },
@@ -3145,7 +3145,7 @@
     "affiliateUrl": "https://www.oliveyoung.co.kr",
     "imageUrl": null,
     "sourceUrl": "https://www.gukjenews.com/news/articleView.html?idxno=3766179",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-28T20:15:07+09:00",
     "updatedAt": "2026-11-29T05:45:55+09:00"
   },
@@ -3163,7 +3163,7 @@
     "affiliateUrl": "https://www.oliveyoung.co.kr",
     "imageUrl": null,
     "sourceUrl": "https://www.sentv.co.kr/article/view/sentv202611270199",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-28T20:15:07+09:00",
     "updatedAt": "2026-11-29T05:45:55+09:00"
   },
@@ -3325,7 +3325,7 @@
     "affiliateUrl": null,
     "imageUrl": null,
     "sourceUrl": "https://m.segye.com/view/20261127505980",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-01T05:46:29+09:00",
     "updatedAt": "2026-12-01T05:46:29+09:00"
   },
@@ -3487,7 +3487,7 @@
     "affiliateUrl": "https://www.oliveyoung.co.kr",
     "imageUrl": null,
     "sourceUrl": "https://sports.khan.co.kr/article/202611302248003",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-02T20:17:19+09:00",
     "updatedAt": "2026-12-02T20:17:19+09:00"
   },
