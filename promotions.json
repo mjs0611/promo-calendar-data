@@ -108,24 +108,6 @@
     "updatedAt": "2026-10-06T20:19:28+09:00"
   },
   {
-    "id": "elevenst-2610-shooting-delivery-sale",
-    "title": "11번가 슈팅배송 환절기 생필품 할인전",
-    "platform": "ELEVENST",
-    "category": "LIVING",
-    "startDate": "2026-10-01T00:00:00+09:00",
-    "endDate": "2026-10-31T23:59:59+09:00",
-    "discountRate": 5,
-    "minSpend": null,
-    "maxDiscountAmount": 5000,
-    "description": "11번가가 10월 31일까지 빠른 배송 서비스 '슈팅배송'을 통해 환절기 생필품 할인전을 진행해요. 신한카드 결제 시 5% 할인, 카카오페이머니 결제 시 5% 할인을 각각 받을 수 있고 할인 한도는 각각 최대 5,000원이에요.",
-    "affiliateUrl": "https://www.11st.co.kr",
-    "imageUrl": null,
-    "sourceUrl": "https://www.news2day.co.kr/article/20261008500254",
-    "isActive": false,
-    "createdAt": "2026-10-10T12:20:55+09:00",
-    "updatedAt": "2026-10-11T05:39:16+09:00"
-  },
-  {
     "id": "kurly-2610-shinhan-card",
     "title": "컬리 신한카드 출시 기념 프로모션",
     "platform": "KURLY",
@@ -3397,7 +3379,7 @@
     "affiliateUrl": "https://www.shinhan.com",
     "imageUrl": null,
     "sourceUrl": "https://www.wikitree.co.kr/articles/1179673",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-02T16:21:22+09:00",
     "updatedAt": "2026-12-03T05:46:56+09:00"
   },
@@ -3541,7 +3523,7 @@
     "affiliateUrl": null,
     "imageUrl": null,
     "sourceUrl": "https://www.mt.co.kr/industry/2026/12/03/2026120214583932654",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-04T05:53:34+09:00",
     "updatedAt": "2026-12-04T05:53:34+09:00"
   },
@@ -3559,7 +3541,7 @@
     "affiliateUrl": "https://store.naver.com",
     "imageUrl": null,
     "sourceUrl": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493549",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-04T12:22:28+09:00",
     "updatedAt": "2026-12-04T12:22:28+09:00"
   },
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-06T16:17:55+09:00",
     "updatedAt": "2026-12-06T16:17:55+09:00"
+  },
+  {
+    "id": "naver-2612-bc-mytag-samsungpay",
+    "title": "네이버플러스 스토어 BC카드 '마이태그' 삼성페이 결제 할인",
+    "platform": "NAVER",
+    "category": "SHOPPING",
+    "startDate": "2026-12-07T00:00:00+09:00",
+    "endDate": "2026-12-31T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "네이버플러스 스토어에서 삼성페이로 결제하면 결제금액에 따라 할인 혜택을 받을 수 있어요. BC카드 '마이태그' 이벤트로, 우리·하나·신한·NH농협·KB국민·BC바로카드와 IBK기업은행·iM뱅크·BNK부산은행·BNK경남은행·Sh수협은행·광주은행의 개인 신용·체크카드 고객이 대상이에요. 혜택별 적용 조건은 페이북 앱에서 확인할 수 있어요.",
+    "affiliateUrl": null,
+    "imageUrl": null,
+    "sourceUrl": "https://www.ajunews.com/view/20261206115723316",
+    "isActive": true,
+    "createdAt": "2026-12-07T05:46:14+09:00",
+    "updatedAt": "2026-12-07T05:46:14+09:00"
   }
 ]
