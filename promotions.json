@@ -450,24 +450,6 @@
     "updatedAt": "2026-10-26T05:37:39+09:00"
   },
   {
-    "id": "lotteon-2610-brand-fantasy",
-    "title": "롯데온 브랜드판타지",
-    "platform": "LOTTEON",
-    "category": "FASHION",
-    "startDate": "2026-10-25T00:00:00+09:00",
-    "endDate": "2026-10-31T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "롯데온이 '브랜드판타지' 행사를 진행합니다. 패션 브랜드별 릴레이 할인 행사를 통해 다양한 브랜드 상품을 할인된 가격에 만나볼 수 있습니다. 행사 기간은 10월 31일까지입니다.",
-    "affiliateUrl": "https://www.lotteon.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.segye.com/newsView/20261024502955",
-    "isActive": false,
-    "createdAt": "2026-10-25T16:20:27+09:00",
-    "updatedAt": "2026-10-25T16:20:27+09:00"
-  },
-  {
     "id": "gmarket-2610-bigsmile-day",
     "title": "G마켓 빅스마일데이",
     "platform": "GMARKET",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-07T16:17:34+09:00",
     "updatedAt": "2026-12-07T16:17:34+09:00"
+  },
+  {
+    "id": "kb-2612-kakaobank-travel-check",
+    "title": "카카오뱅크 트래블 체크카드 출시 기념 최대 30달러 캐시백",
+    "platform": "KB_CARD",
+    "category": "TRAVEL",
+    "startDate": "2026-12-07T00:00:00+09:00",
+    "endDate": "2027-02-28T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "비자와 카카오뱅크가 협업해 출시한 '카카오뱅크 트래블 체크카드'는 18개 주요 통화로 결제할 수 있습니다. 내년 2월 28일까지 카드 발급 고객에게 최대 30달러의 랜덤 캐시백을 제공하며, 국내 첫 결제 시 해외여행보험 할인권도 지급해요. 연회비가 없으며 카카오뱅크 외화통장을 보유한 만 17세 이상 내국인이 신청할 수 있습니다.",
+    "affiliateUrl": "https://www.kakao.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.mk.co.kr/news/economy/12227556",
+    "isActive": true,
+    "createdAt": "2026-12-07T20:13:31+09:00",
+    "updatedAt": "2026-12-07T20:13:31+09:00"
   }
 ]
