@@ -126,24 +126,6 @@
     "updatedAt": "2026-10-17T16:22:58+09:00"
   },
   {
-    "id": "ssg-2610-baroque-anniversary",
-    "title": "SSG닷컴 바로퀵 1주년 감사 행사",
-    "platform": "SSG",
-    "category": "SHOPPING",
-    "startDate": "2026-10-01T00:00:00+09:00",
-    "endDate": "2026-10-31T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "SSG닷컴 퀵커머스 서비스 '바로퀵' 출시 1주년을 맞아 10월 한 달간 고객 감사 행사를 진행해요. 매주 화·수요일 낮 12시부터 오후 2시 사이 4만원 이상 구매 시 1만원 할인 쿠폰을 사용할 수 있어요. 첫 구매 고객은 2만원 이상 구매 시 20%(최대 6000원) 할인 혜택이 적용돼요.",
-    "affiliateUrl": "https://www.ssg.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.startuptoday.co.kr/news/articleView.html?idxno=815322",
-    "isActive": false,
-    "createdAt": "2026-10-11T20:16:28+09:00",
-    "updatedAt": "2026-10-11T20:16:28+09:00"
-  },
-  {
     "id": "kb-2610-kakaobank-cashback",
     "title": "카카오뱅크 더 체크카드 출시 및 캐시백 혜택",
     "platform": "KB_CARD",
@@ -3555,13 +3537,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "크로스오버 모니터를 대상으로 지마켓에서 12월 디지털 가전 세일 페스타가 진행됩니다. 1만원 이상 구매 시 9% 선택쿠폰이 무제한 발급되며 최대 40만원까지 할인받을 수 있습니다. 20만원 이상 구매 시 카드사 즉시할인 7% 혜택도 적용됩니다.",
+    "description": "크로스오버 모니터가 지마켓 '12월 디지털 가전 세일 페스타'에 참여합니다. 1만원 이상 구매 시 최대 40만원 할인 가능한 9% 선택쿠폰이 무제한 발급됩니다. 20만원 이상 구매 시 최대 7만원의 카드사 7% 즉시할인 혜택도 제공됩니다.",
     "affiliateUrl": "https://www.gmarket.co.kr",
     "imageUrl": null,
-    "sourceUrl": "https://www.ilovepcbang.com/news/articleView.html?idxno=204016",
+    "sourceUrl": "https://www.newstap.co.kr/news/articleView.html?idxno=339101",
     "isActive": true,
     "createdAt": "2026-12-06T16:17:55+09:00",
-    "updatedAt": "2026-12-06T16:17:55+09:00"
+    "updatedAt": "2026-12-07T12:20:13+09:00"
   },
   {
     "id": "ssg-2612-ncdigitech-giftcard",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-07T05:46:14+09:00",
     "updatedAt": "2026-12-07T05:46:14+09:00"
+  },
+  {
+    "id": "lotteon-2612-firstapp-doubleday",
+    "title": "롯데온 퍼스트앱더블데이 앱 전용 할인전",
+    "platform": "LOTTEON",
+    "category": "SHOPPING",
+    "startDate": "2026-12-07T00:00:00+09:00",
+    "endDate": "2026-12-08T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "롯데온 앱 전용 행사 '퍼스트앱더블데이'가 12월 7일부터 8일까지 진행됩니다. 리스테린 최대 32%, 오아 12%, 지누스 최대 33% 등 브랜드별 할인 혜택이 제공됩니다. 12월 8일에는 랩시리즈 정품 증정과 블루독 29% 할인 등 추가 혜택이 적용됩니다.",
+    "affiliateUrl": "https://www.lotteon.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.newswhoplus.com/news/articleView.html?idxno=76275",
+    "isActive": true,
+    "createdAt": "2026-12-07T12:20:13+09:00",
+    "updatedAt": "2026-12-07T12:20:13+09:00"
   }
 ]
