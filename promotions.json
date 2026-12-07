@@ -2875,7 +2875,7 @@
     "affiliateUrl": "https://www.kurly.com",
     "imageUrl": null,
     "sourceUrl": "https://www.slist.kr/news/articleView.html?idxno=784939",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-26T16:17:09+09:00",
     "updatedAt": "2026-11-26T16:17:09+09:00"
   },
@@ -3253,7 +3253,7 @@
     "affiliateUrl": "https://www.myrealtrip.com",
     "imageUrl": null,
     "sourceUrl": "https://www.newstap.co.kr/news/articleView.html?idxno=338711",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-01T16:13:47+09:00",
     "updatedAt": "2026-12-01T16:13:47+09:00"
   },
