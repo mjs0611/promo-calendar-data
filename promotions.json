@@ -378,24 +378,6 @@
     "updatedAt": "2026-10-23T20:19:12+09:00"
   },
   {
-    "id": "musinsa-2610-fw-supersale",
-    "title": "무신사 스탠다드 26 FW 슈퍼세일",
-    "platform": "MUSINSA",
-    "category": "FASHION",
-    "startDate": "2026-10-23T00:00:00+09:00",
-    "endDate": "2026-11-01T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "무신사 스탠다드에서 겨울 아우터를 비롯한 전 카테고리 상품을 최대 80% 할인하는 슈퍼세일입니다. 온라인 스토어와 전국 44개 오프라인 매장에서 동시에 진행됩니다. 슈퍼 프라이스, 단 하루 한정가, 균일가 찬스 등 다양한 특가 프로모션도 함께 운영됩니다.",
-    "affiliateUrl": "https://www.musinsa.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.news2day.co.kr/article/20261023500180",
-    "isActive": false,
-    "createdAt": "2026-10-23T12:16:48+09:00",
-    "updatedAt": "2026-10-25T20:15:46+09:00"
-  },
-  {
     "id": "samsung-2611-baeknyeongage",
     "title": "백년가게 삼성카드 10% 청구할인",
     "platform": "SAMSUNG_CARD",
@@ -787,24 +769,6 @@
     "affiliateUrl": "https://www.oliveyoung.co.kr",
     "imageUrl": null,
     "sourceUrl": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579446464307",
-    "isActive": false,
-    "createdAt": "2026-10-26T20:19:40+09:00",
-    "updatedAt": "2026-10-27T12:11:32+09:00"
-  },
-  {
-    "id": "baemin-2610-mcdonalds-bigarch",
-    "title": "배달의민족 맥도날드 빅아치 3,000원 할인",
-    "platform": "BAEMIN",
-    "category": "FOOD",
-    "startDate": "2026-10-26T00:00:00+09:00",
-    "endDate": "2026-11-01T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "빅아치 할인과 별도로 맥도날드 전 메뉴 주문 시 사용 가능한 5,000원 쿠폰도 선착순으로 지급돼요. 쿠팡이츠에서는 와우회원을 대상으로 두찜, 버거킹 등 외식 브랜드 할인 행사도 함께 진행돼요.",
-    "affiliateUrl": "https://www.baemin.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.segye.com/newsView/20261026503230",
     "isActive": false,
     "createdAt": "2026-10-26T20:19:40+09:00",
     "updatedAt": "2026-10-27T12:11:32+09:00"
@@ -3483,13 +3447,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "롯데온이 12월 7일부터 8일까지 이틀간 '퍼스트앱더블데이'를 진행합니다. 리스테린 최대 32% 할인, 오아 앱 전용 12% 할인, 블루독·블루독베이비 29% 할인 및 추가 카드 쿠폰 혜택 등을 제공합니다. 1만원 미만의 프레티, 미샤, 도브 등 인기 뷰티·생활용품 특가 상품도 만나볼 수 있어요.",
+    "description": "롯데온에서 12월 7일부터 8일까지 이틀간 앱 전용 행사 '퍼스트앱더블데이'를 진행합니다. 앱에서만 만나볼 수 있는 할인과 적립 혜택, 매일 달라지는 브랜드 및 상품 특가를 제공합니다. 모바일 쇼핑 고객을 위한 혜택을 강화한 이번 행사는 매월 첫 번째 월요일과 화요일에 정기적으로 운영됩니다.",
     "affiliateUrl": "https://www.lotteon.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.newsis.com/view/NISX20261206_0003897644",
+    "sourceUrl": "https://www.econovill.com/news/articleView.html?idxno=759896",
     "isActive": true,
     "createdAt": "2026-12-07T12:20:13+09:00",
-    "updatedAt": "2026-12-08T12:15:02+09:00"
+    "updatedAt": "2026-12-08T20:18:38+09:00"
   },
   {
     "id": "coupang-2612-wowcard-3rd-anniversary",
@@ -3598,5 +3562,41 @@
     "isActive": true,
     "createdAt": "2026-12-08T16:15:37+09:00",
     "updatedAt": "2026-12-08T16:15:37+09:00"
+  },
+  {
+    "id": "toss-2612-mekkebi-hana-card",
+    "title": "먹깨비 하나카드 출시 기념 배달·간편결제 혜택",
+    "platform": "TOSS",
+    "category": "FOOD",
+    "startDate": "2026-12-07T00:00:00+09:00",
+    "endDate": "2027-01-31T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "하나카드 '먹깨비 하나카드' 출시를 기념해 배달앱 결제 시 최대 20% 적립 혜택을 제공합니다. 전월 실적 40만원 이상 시 월 최대 3만 6000 하나머니를 받을 수 있으며, 배달앱 적립은 일 최대 2000 하나머니 한도로 적용됩니다. 이벤트 기간 중 10만원 이상 결제 시 6만원 상당의 먹깨비 쿠폰도 증정합니다.",
+    "affiliateUrl": "https://www.toss.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570995295165",
+    "isActive": true,
+    "createdAt": "2026-12-08T20:18:38+09:00",
+    "updatedAt": "2026-12-08T20:18:38+09:00"
+  },
+  {
+    "id": "musinsa-2612-abley-holiday",
+    "title": "에이블리 홀리데이 연말 프로모션 최대 20% 할인",
+    "platform": "MUSINSA",
+    "category": "FASHION",
+    "startDate": "2026-12-01T00:00:00+09:00",
+    "endDate": "2026-12-15T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "에이블리에서 연말 행사 '에이블리 홀리데이'를 진행하며 전 상품 최대 13% 할인 쿠폰을 제공합니다. 뷰티 및 라이프스타일 카테고리에는 전용 10% 쿠폰이 지급되며, 인기 패션 상품에는 최대 20% 할인 스페셜 쿠폰을 적용합니다. 디지털 및 홈데코 등 라이프 전 상품 대상 25% 선착순 릴레이 쿠폰도 함께 운영됩니다.",
+    "affiliateUrl": "https://www.musinsa.com",
+    "imageUrl": null,
+    "sourceUrl": "https://daily.hankooki.com/news/articleView.html?idxno=1432737",
+    "isActive": true,
+    "createdAt": "2026-12-08T20:18:38+09:00",
+    "updatedAt": "2026-12-08T20:18:38+09:00"
   }
 ]
