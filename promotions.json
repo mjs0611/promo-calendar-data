@@ -270,24 +270,6 @@
     "updatedAt": "2026-11-13T20:13:22+09:00"
   },
   {
-    "id": "coupang-2610-eats-relay-discount",
-    "title": "쿠팡이츠 릴레이 외식 브랜드 할인전",
-    "platform": "COUPANG",
-    "category": "FOOD",
-    "startDate": "2026-10-23T00:00:00+09:00",
-    "endDate": "2026-11-01T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": 8000,
-    "description": "쿠팡이츠가 와우회원 대상으로 다음 달 1일까지 치킨·피자·버거 등 외식 브랜드 할인 쿠폰을 순차로 제공해요. 23일부터 25일까지는 KFC·호식이두마리치킨·후라이드참잘하는집이 7000원, BHC가 6000원, 도미노피자가 8000원까지 할인되고 26일부터 11월 1일까지는 두찜·배스킨라빈스·버거킹·멕시카나가 이어 참여해요. 쿠폰은 선착순 제한 없이 하루 한 차례 사용할 수 있어요.",
-    "affiliateUrl": "https://www.coupangeats.com",
-    "imageUrl": null,
-    "sourceUrl": "https://news.coupang.com/archives/67694/",
-    "isActive": false,
-    "createdAt": "2026-10-21T05:38:36+09:00",
-    "updatedAt": "2026-10-21T05:38:36+09:00"
-  },
-  {
     "id": "naver-2610-kitchenaid-nneudaseil",
     "title": "키친에이드 네이버 넾다세일 주방가전 최대 42% 할인",
     "platform": "NAVER",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-08T12:15:02+09:00",
     "updatedAt": "2026-12-08T12:15:02+09:00"
+  },
+  {
+    "id": "ssg-2612-ssg7club-starbucks-coupon",
+    "title": "SSG닷컴 쓱7클럽 쓱배송 7만원 이상 구매 스타벅스 쿠폰 증정",
+    "platform": "SSG",
+    "category": "FOOD",
+    "startDate": "2026-12-01T00:00:00+09:00",
+    "endDate": "2026-12-16T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "SSG닷컴 쓱7클럽 멤버십 회원을 대상으로 연말 프로모션을 진행합니다. 오는 16일까지 쓱배송 상품을 7만원 이상 구매한 고객에게 스타벅스 아메리카노 교환권을 선착순으로 증정합니다. 쓱7클럽은 쓱배송 상품 결제액의 7%를 적립해 주는 멤버십입니다.",
+    "affiliateUrl": "https://www.ssg.com",
+    "imageUrl": null,
+    "sourceUrl": "https://sports.hankooki.com/news/articleView.html?idxno=6944915",
+    "isActive": true,
+    "createdAt": "2026-12-08T16:15:37+09:00",
+    "updatedAt": "2026-12-08T16:15:37+09:00"
   }
 ]
