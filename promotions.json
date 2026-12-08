@@ -2029,7 +2029,7 @@
     "affiliateUrl": "https://www.coupang.com",
     "imageUrl": null,
     "sourceUrl": "http://www.newslock.co.kr/news/articleView.html?idxno=140221",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-16T20:12:46+09:00",
     "updatedAt": "2026-11-17T12:27:49+09:00"
   },
@@ -3451,7 +3451,7 @@
     "affiliateUrl": "https://www.lotteon.com",
     "imageUrl": null,
     "sourceUrl": "https://www.econovill.com/news/articleView.html?idxno=759896",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-07T12:20:13+09:00",
     "updatedAt": "2026-12-08T20:18:38+09:00"
   },
