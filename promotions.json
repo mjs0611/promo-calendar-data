@@ -252,24 +252,6 @@
     "updatedAt": "2026-11-05T05:47:52+09:00"
   },
   {
-    "id": "hyundai-2610-petfriends-event",
-    "title": "펫프렌즈 하나카드 반려동물 사진 인증 이벤트",
-    "platform": "HYUNDAI_CARD",
-    "category": "SHOPPING",
-    "startDate": "2026-10-19T00:00:00+09:00",
-    "endDate": "2026-11-01T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": 50000,
-    "maxDiscountAmount": 30000,
-    "description": "펫프렌즈 하나카드로 반려동물과의 일상을 공유하면 혜택을 받을 수 있어요. 참여 손님 중 선착순 100명에게 1만 펫프렌즈 포인트를 주고, 추첨을 통해 최대 30만 펫프렌즈 포인트를 적립해줘요. 10월 31일까지 펫프렌즈 하나카드를 발급받고 펫프렌즈몰에서 5만원 이상 첫 결제하면 3만원을 캐시백받을 수 있어요.",
-    "affiliateUrl": "https://www.hanacard.co.kr",
-    "imageUrl": null,
-    "sourceUrl": "https://www.newspet.co.kr/news/articleView.html?idxno=11739",
-    "isActive": false,
-    "createdAt": "2026-10-19T20:21:59+09:00",
-    "updatedAt": "2026-10-26T05:37:39+09:00"
-  },
-  {
     "id": "kurly-2611-beautyfesta",
     "title": "컬리뷰티페스타 2026",
     "platform": "KURLY",
@@ -3519,13 +3501,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "롯데온 앱 전용 행사 '퍼스트앱더블데이'가 12월 7일부터 8일까지 진행됩니다. 리스테린 최대 32%, 오아 12%, 지누스 최대 33% 등 브랜드별 할인 혜택이 제공됩니다. 12월 8일에는 랩시리즈 정품 증정과 블루독 29% 할인 등 추가 혜택이 적용됩니다.",
+    "description": "롯데온이 12월 7일부터 8일까지 이틀간 '퍼스트앱더블데이'를 진행합니다. 리스테린 최대 32% 할인, 오아 앱 전용 12% 할인, 블루독·블루독베이비 29% 할인 및 추가 카드 쿠폰 혜택 등을 제공합니다. 1만원 미만의 프레티, 미샤, 도브 등 인기 뷰티·생활용품 특가 상품도 만나볼 수 있어요.",
     "affiliateUrl": "https://www.lotteon.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.newswhoplus.com/news/articleView.html?idxno=76275",
+    "sourceUrl": "https://www.newsis.com/view/NISX20261206_0003897644",
     "isActive": true,
     "createdAt": "2026-12-07T12:20:13+09:00",
-    "updatedAt": "2026-12-07T12:20:13+09:00"
+    "updatedAt": "2026-12-08T12:15:02+09:00"
   },
   {
     "id": "coupang-2612-wowcard-3rd-anniversary",
@@ -3591,12 +3573,30 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "비자와 카카오뱅크가 협업해 출시한 '카카오뱅크 트래블 체크카드'는 18개 주요 통화로 결제할 수 있습니다. 내년 2월 28일까지 카드 발급 고객에게 최대 30달러의 랜덤 캐시백을 제공하며, 국내 첫 결제 시 해외여행보험 할인권도 지급해요. 연회비가 없으며 카카오뱅크 외화통장을 보유한 만 17세 이상 내국인이 신청할 수 있습니다.",
+    "description": "카카오뱅크 트래블 체크카드 출시 기념으로 해외 결제 시 최대 30달러 캐시백을 제공합니다. 전월 실적과 관계없이 국제브랜드 수수료 1.1%와 해외이용 수수료 0.25%가 면제되며, 전월 국내 이용금액 30만원 이상 시 공항 라운지 이용 혜택도 받을 수 있어요.",
     "affiliateUrl": "https://www.kakao.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.mk.co.kr/news/economy/12227556",
+    "sourceUrl": "https://www.srtimes.kr/news/articleView.html?idxno=219672",
     "isActive": true,
     "createdAt": "2026-12-07T20:13:31+09:00",
-    "updatedAt": "2026-12-07T20:13:31+09:00"
+    "updatedAt": "2026-12-08T12:15:02+09:00"
+  },
+  {
+    "id": "naver-2612-parata-airline-discount",
+    "title": "파라타항공 양양-상하이 노선 항공권 5만원 할인",
+    "platform": "NAVER",
+    "category": "TRAVEL",
+    "startDate": "2026-12-08T00:00:00+09:00",
+    "endDate": "2026-12-18T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "파라타항공이 12월 8일부터 18일까지 양양-상하이 노선 항공권 할인 프로모션을 진행합니다. 파라타항공 공식 홈페이지와 모바일 웹에서 예약 시 할인 코드를 입력하면 운임에서 5만원을 즉시 할인받을 수 있어요. 탑승 가능 기간은 12월 21일부터 2027년 2월 8일까지입니다.",
+    "affiliateUrl": "https://www.naver.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.econovill.com/news/articleView.html?idxno=759828",
+    "isActive": true,
+    "createdAt": "2026-12-08T12:15:02+09:00",
+    "updatedAt": "2026-12-08T12:15:02+09:00"
   }
 ]
