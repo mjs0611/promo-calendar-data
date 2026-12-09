@@ -1026,24 +1026,6 @@
     "updatedAt": "2026-11-12T05:40:20+09:00"
   },
   {
-    "id": "lotteon-2610-hansam-induction",
-    "title": "롯데온 한샘 엠시스 인덕션 후드 일체형 공동구매 할인",
-    "platform": "LOTTEON",
-    "category": "LIVING",
-    "startDate": "2026-10-31T00:00:00+09:00",
-    "endDate": "2026-11-02T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "롯데온에서 한샘 엠시스 'MK 올인원 프리미엄 인덕션 후드 일체형'을 공동구매 할인 혜택으로 선보입니다. 행사 기간 동안 해당 제품을 최대 49만원 할인된 가격에 구매하실 수 있습니다.",
-    "affiliateUrl": "https://www.lotteon.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.newsis.com/view/NISX20261030_0003848811",
-    "isActive": false,
-    "createdAt": "2026-10-31T12:26:58+09:00",
-    "updatedAt": "2026-10-31T12:26:58+09:00"
-  },
-  {
     "id": "toss-2610-facepay-20pct",
     "title": "토스 페이스페이 20% 적립 (하루 최대 2,000원)",
     "platform": "TOSS",
@@ -1741,7 +1723,7 @@
     "affiliateUrl": "https://toss.im",
     "imageUrl": null,
     "sourceUrl": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=11194",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-13T12:13:59+09:00",
     "updatedAt": "2026-11-15T12:12:20+09:00"
   },
@@ -1780,24 +1762,6 @@
     "isActive": false,
     "createdAt": "2026-11-13T20:13:22+09:00",
     "updatedAt": "2026-11-13T20:13:22+09:00"
-  },
-  {
-    "id": "toss-2611-toreeju-cake-coupon",
-    "title": "뚜레쥬르 토스페이 케이크 선착순 100원 쿠폰",
-    "platform": "TOSS",
-    "category": "FOOD",
-    "startDate": "2026-10-30T00:00:00+09:00",
-    "endDate": "2026-11-01T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "10월 30일부터 11월 1일까지 뚜레쥬르 앱에서 매일 선착순 700명에게 토스페이 케이크를 100원에 구매할 수 있는 쿠폰을 제공했어요. 매장 픽업은 11월 2일부터 10일까지였으며, 지금은 종료됐어요.",
-    "affiliateUrl": null,
-    "imageUrl": null,
-    "sourceUrl": "https://cjnews.cj.net/?p=81792",
-    "isActive": false,
-    "createdAt": "2026-11-14T05:53:20+09:00",
-    "updatedAt": "2026-11-15T05:50:09+09:00"
   },
   {
     "id": "kb_card-2611-aliexpress-visa",
@@ -3598,5 +3562,41 @@
     "isActive": true,
     "createdAt": "2026-12-08T20:18:38+09:00",
     "updatedAt": "2026-12-08T20:18:38+09:00"
+  },
+  {
+    "id": "kurly-2612-icletime-launch",
+    "title": "아이클타임 마켓컬리 신규 4종 론칭 특가 최대 54% 할인",
+    "platform": "KURLY",
+    "category": "FOOD",
+    "startDate": "2026-12-09T00:00:00+09:00",
+    "endDate": "2026-12-23T23:59:59+09:00",
+    "discountRate": 54,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "어린이 건강기능식품 브랜드 '아이클타임'이 마켓컬리에 신규 제품 4종을 입점하고 론칭 특가를 진행해요. 12월 9일 오전 11시부터 12월 23일 오전 11시까지 신규 입점 제품을 최대 54% 할인된 가격에 구매할 수 있어요.",
+    "affiliateUrl": "https://www.kurly.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.enetnews.co.kr/news/articleViewAmp.html?idxno=57273",
+    "isActive": true,
+    "createdAt": "2026-12-10T06:05:01+09:00",
+    "updatedAt": "2026-12-10T06:05:01+09:00"
+  },
+  {
+    "id": "gmarket-2612-hp-gaming-festa",
+    "title": "지마켓 디지털 가전 페스타 HP 빅터스 15·오멘 16 할인",
+    "platform": "GMARKET",
+    "category": "ELECTRONICS",
+    "startDate": "2026-12-08T00:00:00+09:00",
+    "endDate": "2026-12-14T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "HP 공식 유통사 에스라이즈가 지마켓 '디지털 가전 페스타'에서 게이밍 노트북 빅터스 15와 하이퍼엑스 오멘 16을 할인 판매해요. 행사는 12월 8일부터 14일까지 7일간이에요. 기본 할인에 중복 쿠폰, 카드 할인, 선착순 쿠폰이 함께 적용되고, 세부 내용은 지마켓 메인 페이지에서 확인할 수 있어요.",
+    "affiliateUrl": "https://www.gmarket.co.kr",
+    "imageUrl": null,
+    "sourceUrl": "https://www.newstap.co.kr/news/articleView.html?idxno=339443",
+    "isActive": true,
+    "createdAt": "2026-12-10T06:05:01+09:00",
+    "updatedAt": "2026-12-10T06:05:01+09:00"
   }
 ]
