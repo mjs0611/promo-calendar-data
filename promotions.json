@@ -270,24 +270,6 @@
     "updatedAt": "2026-10-23T05:38:39+09:00"
   },
   {
-    "id": "naver-2610-vitamix-nneudaseil",
-    "title": "바이타믹스 네이버 넾다세일",
-    "platform": "NAVER",
-    "category": "LIVING",
-    "startDate": "2026-10-26T00:00:00+09:00",
-    "endDate": "2026-11-08T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "바이타믹스가 네이버플러스 스토어 하반기 '넾다세일'에 참여해 가정용 블렌더 본체 전 모델과 컨테이너 전 품목을 할인 판매합니다. 블렌더 본체와 주요 패키지에는 모델별 중복 쿠폰 할인 혜택이 적용되며, 컨테이너는 정상가 대비 약 20~33% 할인됩니다.",
-    "affiliateUrl": "https://store.naver.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.greened.kr/news/articleView.html?idxno=352792",
-    "isActive": false,
-    "createdAt": "2026-10-22T16:36:10+09:00",
-    "updatedAt": "2026-10-23T12:16:48+09:00"
-  },
-  {
     "id": "kb-2610-china-qr-cashback",
     "title": "KB스타뱅킹 중국 QR 결제 10% 캐시백",
     "platform": "KB_CARD",
@@ -3429,13 +3411,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "로보락코리아가 네이버 '홀리데이+세일'에 참여해 로봇청소기 'S10 맥스V 울트라 스팀'과 무선청소기 'H60' 등을 할인 판매해요. 무선청소기 H60은 쿠폰 적용 시 최대 46%까지 저렴하게 구매할 수 있으며, 1만원 이상 구매 시 10%(최대 5,000원) 할인 쿠폰이 제공됩니다. 하루 세 차례 선착순으로 추가 쿠폰도 증정하니 놓치지 마세요.",
+    "description": "로보락코리아가 네이버 '홀리데이+세일'에 참여해 로봇청소기, 무선청소기, 세탁건조기 등 주요 가전제품을 할인 판매해요. 무선청소기 'H60'은 쿠폰 적용 시 최대 46% 할인된 가격에 구매할 수 있어요. 1만원 이상 구매 시 10%(최대 5,000원), 10만원 이상 7%(최대 2만원), 30만원 이상 5%(최대 7만원) 할인 쿠폰 3종이 제공돼요.",
     "affiliateUrl": "https://www.naver.com",
     "imageUrl": null,
     "sourceUrl": "https://www.sentv.co.kr/article/view/sentv202612100187",
     "isActive": true,
     "createdAt": "2026-12-10T16:16:24+09:00",
-    "updatedAt": "2026-12-10T16:16:24+09:00"
+    "updatedAt": "2026-12-11T20:17:11+09:00"
   },
   {
     "id": "baemin-2612-hansot-discount",
@@ -3447,13 +3429,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "한솥도시락이 배달의민족 이용 고객을 대상으로 연말 할인 프로모션을 진행해요. 배달의민족에서 한솥도시락 전체 가맹점을 주문할 때 결제 단계에서 3,000원 할인 쿠폰을 적용할 수 있어요. 행사 비용은 본사와 배달의민족이 전액 부담하므로 가맹점 부담 없이 혜택을 누릴 수 있어요.",
+    "description": "한솥도시락이 연말연시를 맞아 배달의민족 이용 고객에게 3,000원 할인 쿠폰을 제공해요. 2027년 1월 3일까지 배달의민족 서비스 이용 시 결제 단계에서 쿠폰을 적용할 수 있어요. 행사 비용은 한솥 본사와 배달의민족이 전액 부담하여 가맹점 부담을 없앴어요.",
     "affiliateUrl": "https://www.baemin.com",
     "imageUrl": null,
     "sourceUrl": "https://www.ibabynews.com/news/articleView.html?idxno=158048",
     "isActive": true,
     "createdAt": "2026-12-10T16:16:24+09:00",
-    "updatedAt": "2026-12-10T16:16:24+09:00"
+    "updatedAt": "2026-12-11T20:17:11+09:00"
   },
   {
     "id": "naver-2612-the-sam-brand-day",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-11T16:19:24+09:00",
     "updatedAt": "2026-12-11T16:19:24+09:00"
+  },
+  {
+    "id": "baemin-2612-paris-bagette-sausage-bread",
+    "title": "배민 파리바게뜨 소시지빵 1+1 배짱할인",
+    "platform": "BAEMIN",
+    "category": "FOOD",
+    "startDate": "2026-12-11T00:00:00+09:00",
+    "endDate": "2026-12-13T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "배달의민족은 12월 11일부터 13일까지 파리바게뜨 '추억의 소시지빵' 1+1 행사를 진행해요. 혜택은 매일 오전 11시부터 배민 앱 내 '배짱할인' 페이지에서 쿠폰을 발급받아 적용할 수 있어요.",
+    "affiliateUrl": "https://www.baemin.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.ggilbo.com/news/articleView.html?idxno=1198869",
+    "isActive": true,
+    "createdAt": "2026-12-11T20:17:11+09:00",
+    "updatedAt": "2026-12-11T20:17:11+09:00"
   }
 ]
