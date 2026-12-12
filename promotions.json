@@ -594,24 +594,6 @@
     "updatedAt": "2026-10-25T22:40:00+09:00"
   },
   {
-    "id": "naver-2610-aeremade-nneudaseil",
-    "title": "에어메이드 네이버 넾다세일 가습기·생활가전 할인",
-    "platform": "NAVER",
-    "category": "LIVING",
-    "startDate": "2026-10-26T00:00:00+09:00",
-    "endDate": "2026-11-08T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "에어메이드가 네이버 넾다세일에 참여해 가습기와 생활가전을 할인 판매해요. 아쿠아마린 9002 가습기는 최대 47%, 슈퍼글로닉 Slim 헤어드라이기는 최대 70% 할인된 가격에 만나볼 수 있어요. 매일 오전 10시부터 1만원 이상 구매 시 10% 할인 쿠폰을 선착순으로 발급해요.",
-    "affiliateUrl": "https://www.naver.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.fntoday.co.kr/news/articleView.html?idxno=396091",
-    "isActive": false,
-    "createdAt": "2026-10-26T16:20:16+09:00",
-    "updatedAt": "2026-10-26T16:20:16+09:00"
-  },
-  {
     "id": "naver-2610-doctorj-nneudaseil",
     "title": "닥터지 네이버 넾다세일 크림·선케어 최대 75% 할인",
     "platform": "NAVER",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-12T05:44:52+09:00",
     "updatedAt": "2026-12-12T05:44:52+09:00"
+  },
+  {
+    "id": "naver-2612-starbucks-double-green",
+    "title": "스타벅스 네이버페이 '더블 그린 페스타' 20% 포인트 적립",
+    "platform": "NAVER",
+    "category": "FOOD",
+    "startDate": "2026-12-11T00:00:00+09:00",
+    "endDate": "2026-12-31T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "스타벅스 전 매장에서 네이버페이 QR로 8,000원 이상 결제 시 결제액의 20%를 네이버페이 포인트로 즉시 적립해드려요. 적립 한도는 최대 2,000원이며 1인당 1회 참여 가능합니다. 네이버페이 회원에게는 스타벅스 제조 음료 20% 할인 쿠폰도 한정 수량으로 제공해요.",
+    "affiliateUrl": "https://www.naver.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.the-pr.co.kr/news/articleView.html?idxno=63716",
+    "isActive": true,
+    "createdAt": "2026-12-12T20:14:07+09:00",
+    "updatedAt": "2026-12-12T20:14:07+09:00"
   }
 ]
