@@ -594,24 +594,6 @@
     "updatedAt": "2026-10-25T22:40:00+09:00"
   },
   {
-    "id": "naver-2610-doctorj-nneudaseil",
-    "title": "닥터지 네이버 넾다세일 크림·선케어 최대 75% 할인",
-    "platform": "NAVER",
-    "category": "BEAUTY",
-    "startDate": "2026-10-26T00:00:00+09:00",
-    "endDate": "2026-11-08T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "닥터지가 네이버 브랜드스토어에서 크림과 선케어 등 베스트셀러를 최대 75% 할인된 가격으로 판매합니다. 전 품목 반값 할인과 브랜드 전용 쿠폰, 구매 사은품 혜택이 함께 제공됩니다. 매일 오전 11시 한정 수량 오픈런 특가와 27일 오후 7시 라이브 방송 한정 혜택도 확인해 보세요.",
-    "affiliateUrl": "https://store.naver.com",
-    "imageUrl": null,
-    "sourceUrl": "http://www.bokuennews.com/m/m_article.html?no=286099",
-    "isActive": false,
-    "createdAt": "2026-10-26T16:20:16+09:00",
-    "updatedAt": "2026-10-27T16:18:29+09:00"
-  },
-  {
     "id": "oliveyoung-2610-arocell-blackfesta",
     "title": "올리브영 아로셀 블랙 페스타 최대 88% 할인",
     "platform": "OLIVEYOUNG",
@@ -3537,13 +3519,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "배달의민족에서 파리바게뜨 '추억의 소시지빵' 2개를 1개 가격에 구매할 수 있어요. 배달이나 픽업으로 7천400원 이상 주문하면 쿠폰을 적용할 수 있어요. 쿠폰은 매일 오전 11시부터 배달의민족 앱의 '배짱할인' 페이지에서 발급받을 수 있어요.",
+    "description": "배달의민족 배달·픽업 주문 시 파리바게뜨 '추억의 소시지빵' 2개를 1개 가격에 구매할 수 있어요. 매일 11:00부터 배달의민족 앱의 '배짱할인' 페이지에서 쿠폰을 발급받아야 해요.",
     "affiliateUrl": "https://www.baemin.com",
     "imageUrl": null,
     "sourceUrl": "https://www.ggilbo.com/news/articleView.html?idxno=1198869",
     "isActive": true,
     "createdAt": "2026-12-11T20:17:11+09:00",
-    "updatedAt": "2026-12-12T05:44:52+09:00"
+    "updatedAt": "2026-12-13T05:41:56+09:00"
   },
   {
     "id": "baemin-2612-uplus-week-jadamchicken",
@@ -3555,17 +3537,17 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": 9500,
-    "description": "LG유플러스 멤버십 행사 '플러스 위크'에서 배달의민족 자담치킨 9500원 할인 쿠폰을 받을 수 있어요. 쿠폰은 12월 14일부터 18일까지 LG유플러스 통합 앱 'U+one'에서 제휴사별로 1인당 한 번씩 받을 수 있어요.",
+    "description": "LG유플러스 '12월 플러스 위크'에서 배달의민족 자담치킨 9500원 할인 쿠폰을 제공해요. 행사 기간 U+one 앱에서 제휴사별로 1인당 1회 발급받을 수 있어요. 준비한 물량이 소진되면 조기 마감해요.",
     "affiliateUrl": null,
     "imageUrl": null,
-    "sourceUrl": "https://zdnet.co.kr/view/?no=20261211103227",
+    "sourceUrl": "https://www.onews.tv/news/articleView.html?idxno=293744",
     "isActive": true,
     "createdAt": "2026-12-12T05:44:52+09:00",
-    "updatedAt": "2026-12-12T05:44:52+09:00"
+    "updatedAt": "2026-12-13T05:41:56+09:00"
   },
   {
     "id": "musinsa-2612-uplus-week-money",
-    "title": "LG유플러스 플러스 위크 무신사머니 최대 5천원 제공",
+    "title": "LG유플러스 플러스 위크 무신사머니 최대 5000원 제공",
     "platform": "MUSINSA",
     "category": "FASHION",
     "startDate": "2026-12-14T00:00:00+09:00",
@@ -3573,13 +3555,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "LG유플러스 멤버십 행사 '플러스 위크'에서 무신사머니를 최대 5천원 받을 수 있어요. 행사 쿠폰은 12월 14일부터 18일까지 LG유플러스 통합 앱 'U+one'에서 제휴사별로 1인당 한 번씩 받을 수 있어요.",
+    "description": "LG유플러스 '12월 플러스 위크'에서 무신사머니를 최대 5000원 제공해요. 행사 기간 U+one 앱에서 제휴사별로 1인당 1회 쿠폰을 발급받을 수 있어요. 준비한 물량이 소진되면 조기 마감해요.",
     "affiliateUrl": null,
     "imageUrl": null,
-    "sourceUrl": "https://zdnet.co.kr/view/?no=20261211103227",
+    "sourceUrl": "https://www.onews.tv/news/articleView.html?idxno=293744",
     "isActive": true,
     "createdAt": "2026-12-12T05:44:52+09:00",
-    "updatedAt": "2026-12-12T05:44:52+09:00"
+    "updatedAt": "2026-12-13T05:41:56+09:00"
   },
   {
     "id": "naver-2612-starbucks-double-green",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-12T20:14:07+09:00",
     "updatedAt": "2026-12-12T20:14:07+09:00"
+  },
+  {
+    "id": "naver-2612-vitagram-winter-gift",
+    "title": "비타그램 네이버 연말 선물전 및 겨울 온열 기획전 최대 70% 할인",
+    "platform": "NAVER",
+    "category": "ELECTRONICS",
+    "startDate": "2026-12-11T00:00:00+09:00",
+    "endDate": "2026-12-21T23:59:59+09:00",
+    "discountRate": 70,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "'USB 온열방석'과 '에어로닉스 충전식 손난로 듀오핫'을 포함한 9개 제품에 5000원 할인 쿠폰을 제공해요. 2만원 이상 구매하면 무료배송 혜택을 받을 수 있어요.",
+    "affiliateUrl": null,
+    "imageUrl": null,
+    "sourceUrl": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575262309733",
+    "isActive": true,
+    "createdAt": "2026-12-13T05:41:56+09:00",
+    "updatedAt": "2026-12-13T05:41:56+09:00"
   }
 ]
