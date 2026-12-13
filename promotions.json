@@ -3541,7 +3541,7 @@
     "affiliateUrl": "https://www.musinsa.com",
     "imageUrl": null,
     "sourceUrl": "https://www.onews.tv/news/articleView.html?idxno=293744",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-12T05:44:52+09:00",
     "updatedAt": "2026-12-14T05:44:30+09:00"
   },
@@ -3595,7 +3595,7 @@
     "affiliateUrl": "https://www.nhcard.com",
     "imageUrl": null,
     "sourceUrl": "https://news.tf.co.kr/read/economy/2400068.htm",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-13T20:14:35+09:00",
     "updatedAt": "2026-12-13T20:14:35+09:00"
   }
