@@ -3447,13 +3447,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "NH농협카드는 연말연시 해외여행 및 직구 수요를 겨냥해 해외 결제 캐시백 이벤트를 실시합니다. 응모한 고객에게 기간 내 해외 결제 금액의 10%를 캐시백으로 제공하며, 한도는 5만원입니다.",
+    "description": "NH농협 개인 신용·체크카드로 해외 온·오프라인 결제 시 결제 금액의 10%를 캐시백으로 돌려받으세요. 행사 기간 해외 결제액을 합산해 지급하며 최대 한도는 5만원입니다. BC·선불·기프트·법인카드는 대상에서 제외되며 최소 결제금액 조건은 없습니다.",
     "affiliateUrl": "https://www.nonghyupcard.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.m-i.kr/news/articleView.html?idxno=2030029",
+    "sourceUrl": "https://www.bizwnews.com/news/articleView.html?idxno=154947",
     "isActive": true,
     "createdAt": "2026-12-11T16:19:24+09:00",
-    "updatedAt": "2026-12-11T16:19:24+09:00"
+    "updatedAt": "2026-12-13T16:12:42+09:00"
   },
   {
     "id": "elevenst-2612-e-coupon-hotdeal",
