@@ -3271,7 +3271,7 @@
     "affiliateUrl": "https://www.toss.com",
     "imageUrl": null,
     "sourceUrl": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570995295165",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-08T20:18:38+09:00",
     "updatedAt": "2026-12-08T20:18:38+09:00"
   },
@@ -3451,7 +3451,7 @@
     "affiliateUrl": "https://www.nonghyupcard.com",
     "imageUrl": null,
     "sourceUrl": "https://www.bizwnews.com/news/articleView.html?idxno=154947",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-11T16:19:24+09:00",
     "updatedAt": "2026-12-13T16:12:42+09:00"
   },
@@ -3559,7 +3559,7 @@
     "affiliateUrl": "https://www.musinsa.com",
     "imageUrl": null,
     "sourceUrl": "https://www.thepowernews.co.kr/view.php?ud=202612111339371924de3f0aa1be_7",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-12T05:44:52+09:00",
     "updatedAt": "2026-12-13T12:17:43+09:00"
   },
@@ -3573,10 +3573,10 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "스타벅스 전국 매장에서 네이버페이 QR 결제 시 8000원 이상 결제하면 결제액의 20%를 최대 2000원 한도로 즉시 적립해 드립니다. 네이버페이 회원에게는 제조 음료 20% 할인 쿠폰도 한정 수량으로 제공됩니다.",
-    "affiliateUrl": "https://www.naver.com",
+    "description": "대상 스타벅스 매장 카운터에서 할인 후 8,000원 이상을 Npay 머니·포인트 QR로 결제하면 20% 적립(1인 1회, 최대 2,000원, 선착순). 등록 카드·계좌 간편결제, 키오스크·사이렌오더·딜리버리는 제외됩니다. 제조 음료 1잔 20% 쿠폰과 중복할 수 있지만 할인 후에도 8,000원 이상이어야 합니다.",
+    "affiliateUrl": "https://mkt.naver.com/event/mo/starbucksevent",
     "imageUrl": null,
-    "sourceUrl": "https://mydaily.co.kr/page/view/2026121110282450658",
+    "sourceUrl": "https://mkt.naver.com/event/mo/starbucksevent",
     "isActive": true,
     "createdAt": "2026-12-12T20:14:07+09:00",
     "updatedAt": "2026-12-13T12:17:43+09:00"
