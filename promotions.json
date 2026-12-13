@@ -1165,7 +1165,7 @@
     "affiliateUrl": "https://www.baemin.com",
     "imageUrl": null,
     "sourceUrl": "https://www.mt.co.kr/industry/2026/12/03/2026120214583932654",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-07T12:17:47+09:00",
     "updatedAt": "2026-12-04T05:53:34+09:00"
   },
@@ -2731,7 +2731,7 @@
     "affiliateUrl": "https://www.coupang.com",
     "imageUrl": null,
     "sourceUrl": "https://www.newstap.co.kr/news/articleView.html?idxno=338936",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-01T05:46:29+09:00",
     "updatedAt": "2026-12-04T05:53:34+09:00"
   },
@@ -2929,7 +2929,7 @@
     "affiliateUrl": "https://www.naver.com",
     "imageUrl": null,
     "sourceUrl": "http://www.spochoo.com/news/articleView.html?idxno=132577",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-02T20:17:19+09:00",
     "updatedAt": "2026-12-02T20:17:19+09:00"
   },
@@ -3505,7 +3505,7 @@
     "affiliateUrl": "https://www.baemin.com",
     "imageUrl": null,
     "sourceUrl": "https://www.ggilbo.com/news/articleView.html?idxno=1198869",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-11T20:17:11+09:00",
     "updatedAt": "2026-12-13T05:41:56+09:00"
   },
@@ -3518,32 +3518,32 @@
     "endDate": "2026-12-18T23:59:59+09:00",
     "discountRate": null,
     "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "LG유플러스 '플러스 위크' 기간 동안 배달의민족에서 자담치킨 9500원 할인 쿠폰을 제공합니다. U+one 앱에서 제휴사별 할인쿠폰을 1인당 1회 발급받을 수 있습니다.",
+    "maxDiscountAmount": 9500,
+    "description": "LG유플러스 'U+one' 앱의 '12월 플러스 위크'에서 배달의민족 자담치킨 9500원 할인 쿠폰을 제공해요. 쿠폰은 행사 기간 중 제휴사별로 1인당 1회 발급하며, 준비한 물량이 소진되면 조기 마감해요.",
     "affiliateUrl": "https://www.baemin.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.thepowernews.co.kr/view.php?ud=202612111339371924de3f0aa1be_7",
+    "sourceUrl": "https://www.onews.tv/news/articleView.html?idxno=293744",
     "isActive": true,
     "createdAt": "2026-12-12T05:44:52+09:00",
-    "updatedAt": "2026-12-13T12:17:43+09:00"
+    "updatedAt": "2026-12-14T05:44:30+09:00"
   },
   {
     "id": "musinsa-2612-uplus-week-money",
     "title": "LG유플러스 플러스 위크 무신사머니 최대 5000원 제공",
     "platform": "MUSINSA",
-    "category": "FASHION",
+    "category": "SHOPPING",
     "startDate": "2026-12-14T00:00:00+09:00",
     "endDate": "2026-12-18T23:59:59+09:00",
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "LG유플러스 '플러스 위크' 행사 기간에 맞춰 무신사에서 무신사머니 최대 5000원 혜택을 제공합니다. U+one 앱을 통해 제휴 할인쿠폰을 발급받아 사용 가능합니다.",
+    "description": "LG유플러스 'U+one' 앱의 '12월 플러스 위크'에서 무신사머니 최대 5000원 혜택을 제공해요. 쿠폰은 행사 기간 중 제휴사별로 1인당 1회 발급하며, 준비한 물량이 소진되면 조기 마감해요.",
     "affiliateUrl": "https://www.musinsa.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.thepowernews.co.kr/view.php?ud=202612111339371924de3f0aa1be_7",
-    "isActive": false,
+    "sourceUrl": "https://www.onews.tv/news/articleView.html?idxno=293744",
+    "isActive": true,
     "createdAt": "2026-12-12T05:44:52+09:00",
-    "updatedAt": "2026-12-13T12:17:43+09:00"
+    "updatedAt": "2026-12-14T05:44:30+09:00"
   },
   {
     "id": "naver-2612-starbucks-double-green",
