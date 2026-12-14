@@ -828,24 +828,6 @@
     "updatedAt": "2026-11-05T16:21:43+09:00"
   },
   {
-    "id": "ssg-2611-ssuk-day",
-    "title": "신세계 쓱데이 대한민국 시그니처 세일",
-    "platform": "SSG",
-    "category": "SHOPPING",
-    "startDate": "2026-11-01T00:00:00+09:00",
-    "endDate": "2026-11-08T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "이마트 쓱데이 마지막 주말 할인 행사로 신선식품과 델리 상품을 최대 50% 할인합니다. LG전자 대형가전 행사카드 결제 시 최대 190만원의 신세계상품권을 증정하며, 닌텐도 스위치2 본체와 타이틀 동시 구매 시 2만원 할인 혜택이 있습니다.",
-    "affiliateUrl": "https://www.ssg.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.cstimes.com/news/articleView.html?idxno=726647",
-    "isActive": false,
-    "createdAt": "2026-11-02T12:21:58+09:00",
-    "updatedAt": "2026-11-07T16:09:10+09:00"
-  },
-  {
     "id": "gmarket-2611-bigsmile-day",
     "title": "G마켓 빅스마일데이 2주차 식품·가전 특가",
     "platform": "GMARKET",
@@ -862,24 +844,6 @@
     "isActive": false,
     "createdAt": "2026-11-02T12:21:58+09:00",
     "updatedAt": "2026-11-12T16:14:05+09:00"
-  },
-  {
-    "id": "naver-2611-previts-nneudaseil",
-    "title": "프레비츠 네이버 넾다세일 최대 60% 할인",
-    "platform": "NAVER",
-    "category": "BEAUTY",
-    "startDate": "2026-11-01T00:00:00+09:00",
-    "endDate": "2026-11-08T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "비건 뷰티 브랜드 프레비츠가 네이버플러스 스토어 '넾다세일'에 참여해 환절기 피부 케어 혜택을 제공합니다. 아쿠아 비건 선크림은 최대 60%, 앰플 기획 구성은 최대 37% 할인되며, 선세럼은 1+1 구성으로 판매됩니다. 선착순으로 5~10% 할인 쿠폰이 제공되고, 4만원 이상 구매 시 파우치가 증정됩니다.",
-    "affiliateUrl": "https://store.naver.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.ibabynews.com/news/articleView.html?idxno=156431",
-    "isActive": false,
-    "createdAt": "2026-11-02T16:24:40+09:00",
-    "updatedAt": "2026-11-02T16:24:40+09:00"
   },
   {
     "id": "oliveyoung-2611-k-online-week",
@@ -3598,5 +3562,41 @@
     "isActive": false,
     "createdAt": "2026-12-14T12:20:32+09:00",
     "updatedAt": "2026-12-14T12:20:32+09:00"
+  },
+  {
+    "id": "baemin-2612-reusable-coupon",
+    "title": "배달의민족 연말 다회용기 주문 할인 쿠폰",
+    "platform": "BAEMIN",
+    "category": "FOOD",
+    "startDate": "2026-12-14T00:00:00+09:00",
+    "endDate": "2026-12-27T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "배달의민족에서 다회용기로 음식을 주문하면 선착순으로 7,000원 할인 쿠폰을 받을 수 있어요. 광명시와 천안시에서는 1만원 쿠폰이 지급되며, 계정당 최대 3회까지 사용 가능합니다. 준비된 수량이 소진되면 행사가 조기 종료되니 서둘러 신청하세요.",
+    "affiliateUrl": "https://www.baemin.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.mk.co.kr/news/business/12233406",
+    "isActive": true,
+    "createdAt": "2026-12-14T16:18:33+09:00",
+    "updatedAt": "2026-12-14T16:18:33+09:00"
+  },
+  {
+    "id": "baemin-2612-jecheon-baeldalmao",
+    "title": "제천시 배달모아 12월 할인 행사",
+    "platform": "BAEMIN",
+    "category": "FOOD",
+    "startDate": "2026-12-14T00:00:00+09:00",
+    "endDate": "2026-12-20T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "제천시 공공배달앱 '배달모아'에서 12월 14일부터 20일까지 선착순 3,500명에게 3,000원 할인 쿠폰을 제공해요. 가맹점에서 1만 5,000원 이상 주문 시 사용 가능하며, 1인당 하루 1회 발급받을 수 있습니다. 쿠폰 소진 시 조기 종료되니 확인 후 이용하세요.",
+    "affiliateUrl": null,
+    "imageUrl": null,
+    "sourceUrl": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094404",
+    "isActive": true,
+    "createdAt": "2026-12-14T16:18:33+09:00",
+    "updatedAt": "2026-12-14T16:18:33+09:00"
   }
 ]
