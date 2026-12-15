@@ -828,24 +828,6 @@
     "updatedAt": "2026-11-04T12:13:41+09:00"
   },
   {
-    "id": "toss-2611-cu-pokemon",
-    "title": "CU 포켓몬 상품 토스페이 결제 최대 30% 할인",
-    "platform": "TOSS",
-    "category": "SHOPPING",
-    "startDate": "2026-11-01T00:00:00+09:00",
-    "endDate": "2026-11-10T23:59:59+09:00",
-    "discountRate": 30,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "CU에서 포켓CU 멤버십 QR을 스캔한 뒤 포켓몬 상품을 토스페이로 2개 이상 결제하면 최대 30% 할인받아요. 11월 1일부터 10일까지 혜택을 받을 수 있어요.",
-    "affiliateUrl": null,
-    "imageUrl": null,
-    "sourceUrl": "https://www.news2day.co.kr/article/20261102500270",
-    "isActive": false,
-    "createdAt": "2026-11-03T05:45:41+09:00",
-    "updatedAt": "2026-11-04T05:46:15+09:00"
-  },
-  {
     "id": "gmarket-2611-roborock-bigsmile",
     "title": "로보락 G마켓 빅스마일데이 로봇청소기·생활가전 할인",
     "platform": "GMARKET",
@@ -2983,7 +2965,7 @@
     "affiliateUrl": "https://www.tanggyoyo.com",
     "imageUrl": null,
     "sourceUrl": "https://www.seoultimes.news/news/article.html?no=2000103183",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-07T16:17:34+09:00",
     "updatedAt": "2026-12-07T16:17:34+09:00"
   },
@@ -3091,7 +3073,7 @@
     "affiliateUrl": "https://www.musinsa.com",
     "imageUrl": null,
     "sourceUrl": "https://daily.hankooki.com/news/articleView.html?idxno=1432737",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-08T20:18:38+09:00",
     "updatedAt": "2026-12-08T20:18:38+09:00"
   },
@@ -3501,13 +3483,13 @@
     "discountRate": null,
     "minSpend": 18000,
     "maxDiscountAmount": 4500,
-    "description": "쿠팡 와우회원이 쿠팡이츠에서 프랭크버거를 1만8000원 이상 배달 주문하면 전 메뉴 최대 4500원 할인받을 수 있어요. 할인 쿠폰을 발급받지 않아도 2000원 할인이 적용되고, 행사 기간 중 이용 횟수 제한이 없어요.",
-    "affiliateUrl": "https://www.coupang.com",
+    "description": "쿠팡 와우회원이 쿠팡이츠에서 프랭크버거 전 메뉴를 1만8000원 이상 배달 주문하면 할인받을 수 있어요. 앱에서 할인쿠폰을 내려받아 결제하면 4500원이 할인되고, 쿠폰을 발급받지 않은 고객에게도 2000원 할인을 제공해요. 행사 기간 1인당 이용 횟수 제한 없이 주문 조건을 충족할 때마다 할인받을 수 있어요.",
+    "affiliateUrl": "https://www.coupangeats.com/",
     "imageUrl": null,
     "sourceUrl": "https://www.thepublic.kr/news/articleViewAmp.html?idxno=331431",
     "isActive": true,
     "createdAt": "2026-12-14T20:21:08+09:00",
-    "updatedAt": "2026-12-15T16:16:33+09:00"
+    "updatedAt": "2026-12-16T05:45:23+09:00"
   },
   {
     "id": "coupang-2612-super-eats-festival",
@@ -3519,13 +3501,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": 10000,
-    "description": "쿠팡이츠 슈퍼이츠 페스티벌에서 와우회원에게 선착순 최대 1만원 할인 쿠폰을 제공해요. 최대 8000원, 최소 3000원 이상 할인 쿠폰도 추첨으로 지급해요.",
-    "affiliateUrl": "https://www.coupang.com",
+    "description": "쿠팡 와우회원을 대상으로 쿠팡이츠 행사 참여 브랜드 이용 시 선착순 최대 1만원 할인 쿠폰을 제공해요. 별도로 추첨을 통해 최소 3000원 이상, 최대 8000원 할인 쿠폰도 지급해요.",
+    "affiliateUrl": "https://www.coupangeats.com/",
     "imageUrl": null,
     "sourceUrl": "https://www.wsobi.com/news/articleView.html?idxno=400472",
     "isActive": true,
     "createdAt": "2026-12-14T20:21:08+09:00",
-    "updatedAt": "2026-12-15T16:16:33+09:00"
+    "updatedAt": "2026-12-16T05:45:23+09:00"
   },
   {
     "id": "musinsa-2612-galtaeyoung-promo",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-15T20:19:25+09:00",
     "updatedAt": "2026-12-15T20:19:25+09:00"
+  },
+  {
+    "id": "coupang-2612-brand-launch-reward",
+    "title": "쿠팡 '발룬' 입점 이벤트 쿠팡캐시 2만원 추첨 증정",
+    "platform": "COUPANG",
+    "category": "SHOPPING",
+    "startDate": "2026-12-14T00:00:00+09:00",
+    "endDate": "2026-12-27T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "아이쇼스피드 브랜드 '발룬'이 쿠팡에서 12월 26일 론칭을 앞두고 14일부터 사전예약을 진행해요. 12월 14일부터 27일까지 진행하는 이벤트에 참여한 고객 중 총 30명을 추첨해 쿠팡캐시 2만원을 증정해요.",
+    "affiliateUrl": "https://www.coupang.com/",
+    "imageUrl": null,
+    "sourceUrl": "https://www.wsobi.com/news/articleView.html?idxno=400472",
+    "isActive": true,
+    "createdAt": "2026-12-16T05:45:23+09:00",
+    "updatedAt": "2026-12-16T05:45:23+09:00"
   }
 ]
