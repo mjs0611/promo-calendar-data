@@ -1170,24 +1170,6 @@
     "updatedAt": "2026-11-12T12:15:18+09:00"
   },
   {
-    "id": "toss-2611-cu-pepero",
-    "title": "CU 초코·초코필드 빼빼로 최대 50% 할인",
-    "platform": "TOSS",
-    "category": "FOOD",
-    "startDate": "2026-11-01T00:00:00+09:00",
-    "endDate": "2026-11-10T23:59:59+09:00",
-    "discountRate": 50,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "CU에서 초코·초코필드 빼빼로 2종을 11월 1일부터 10일까지 최대 50% 할인된 가격으로 살 수 있어요. 카카오페이 포인트·머니 또는 토스페이 머니·계좌 등 지정된 결제수단으로 결제해야 혜택을 받을 수 있어요.",
-    "affiliateUrl": "https://toss.im",
-    "imageUrl": null,
-    "sourceUrl": "https://contents.premium.naver.com/firstnews/9firstnews9/contents/261109024711878pp",
-    "isActive": false,
-    "createdAt": "2026-11-12T05:40:20+09:00",
-    "updatedAt": "2026-11-12T05:40:20+09:00"
-  },
-  {
     "id": "elevenst-2611-t-membership-festa",
     "title": "11번가 T 멤버십 쇼핑 페스타 최대 50% 할인",
     "platform": "ELEVENST",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-16T05:45:23+09:00",
     "updatedAt": "2026-12-16T05:45:23+09:00"
+  },
+  {
+    "id": "naver-2612-catchwell-holiday-sale",
+    "title": "캐치웰 네이버 홀리데이 세일 쿠폰 및 포인트 적립",
+    "platform": "NAVER",
+    "category": "LIVING",
+    "startDate": "2026-12-16T00:00:00+09:00",
+    "endDate": "2026-12-23T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": 25000,
+    "description": "캐치웰 네이버 브랜드스토어에서 알림받기 쿠폰 2만5000원을 받을 수 있어요. 포토리뷰를 작성하면 네이버페이 포인트 1만5000원이 적립돼요. 행사는 12월 16일 오후 9시부터 23일 자정까지 진행돼요.",
+    "affiliateUrl": "https://brand.naver.com/catchwell",
+    "imageUrl": null,
+    "sourceUrl": "https://www.gosiweek.com/article/1065586244124510",
+    "isActive": true,
+    "createdAt": "2026-12-16T20:15:58+09:00",
+    "updatedAt": "2026-12-16T20:15:58+09:00"
   }
 ]
