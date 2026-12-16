@@ -3552,16 +3552,16 @@
     "category": "TRAVEL",
     "startDate": "2026-12-15T00:00:00+09:00",
     "endDate": "2026-12-17T23:59:59+09:00",
-    "discountRate": 10,
+    "discountRate": null,
     "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "세부, 나트랑, 다낭 등 동남아 인기 휴양지 여행 상품을 카드사 10% 할인, 카카오페이 5% 할인 혜택과 함께 만나볼 수 있어요. 세부 자유여행 4·5일 패키지는 최대 혜택가 49만원대부터 준비했어요.",
+    "maxDiscountAmount": 30000,
+    "description": "11번가와 하나투어가 함께 진행하는 해외여행 특가 기획전으로, 세부, 나트랑 등 휴양지 상품을 만나볼 수 있어요. KB카드로 결제하면 10% 할인(최대 3만원), 카카오페이로 결제하면 5% 할인(최대 20만원) 혜택을 받을 수 있어요. 필리핀 세부 자유여행은 할인 적용 시 49만원대부터 구매할 수 있어요.",
     "affiliateUrl": "https://www.11st.co.kr",
     "imageUrl": null,
-    "sourceUrl": "https://www.mt.co.kr/living/2026/12/15/2026121509421479452",
+    "sourceUrl": "https://zdnet.co.kr/view/?no=20261215150940",
     "isActive": true,
     "createdAt": "2026-12-15T20:19:25+09:00",
-    "updatedAt": "2026-12-15T20:19:25+09:00"
+    "updatedAt": "2026-12-16T12:20:23+09:00"
   },
   {
     "id": "gmarket-2612-hp-laptop-christmas",
@@ -3573,13 +3573,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "HP 게이밍 노트북 빅터스 15, 오멘 16, 옴니북 X 등 3종이 참여해요. HP 제품 자체 할인과 함께 지마켓 중복 쿠폰 및 카드할인 혜택도 적용돼요.",
+    "description": "HP 공식 유통사 에스라이즈가 지마켓 '빡세일 크리스마스'에 참여해 HP 노트북 할인 행사를 진행해요. 게이밍 노트북 빅터스 15, 오멘 16과 스마트 AI 노트북 옴니북 X까지 총 3종이 참여해요. HP 제품 자체 할인과 함께 지마켓 중복 쿠폰 및 카드할인 혜택이 제공돼요.",
     "affiliateUrl": "https://www.gmarket.co.kr",
     "imageUrl": null,
     "sourceUrl": "https://kbench.com/?q=node/284176",
     "isActive": true,
     "createdAt": "2026-12-15T20:19:25+09:00",
-    "updatedAt": "2026-12-15T20:19:25+09:00"
+    "updatedAt": "2026-12-16T12:20:23+09:00"
   },
   {
     "id": "coupang-2612-brand-launch-reward",
