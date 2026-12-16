@@ -3536,7 +3536,7 @@
     "endDate": "2026-12-17T23:59:59+09:00",
     "discountRate": null,
     "minSpend": null,
-    "maxDiscountAmount": 30000,
+    "maxDiscountAmount": null,
     "description": "11번가와 하나투어가 함께 진행하는 해외여행 특가 기획전으로, 세부, 나트랑 등 휴양지 상품을 만나볼 수 있어요. KB카드로 결제하면 10% 할인(최대 3만원), 카카오페이로 결제하면 5% 할인(최대 20만원) 혜택을 받을 수 있어요. 필리핀 세부 자유여행은 할인 적용 시 49만원대부터 구매할 수 있어요.",
     "affiliateUrl": "https://www.11st.co.kr",
     "imageUrl": null,
