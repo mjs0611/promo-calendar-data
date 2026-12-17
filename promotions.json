@@ -738,24 +738,6 @@
     "updatedAt": "2026-10-31T16:21:58+09:00"
   },
   {
-    "id": "coupang-2611-rocket-direct-double-eleven",
-    "title": "쿠팡 로켓직구 더블일레븐 최대 1만원 할인 쿠폰",
-    "platform": "COUPANG",
-    "category": "SHOPPING",
-    "startDate": "2026-11-01T00:00:00+09:00",
-    "endDate": "2026-11-11T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "쿠팡은 11월 11일까지 로켓직구 중국·홍콩 스토어 상품을 대상으로 '더블일레븐' 행사를 진행합니다. 해당 기간 동안 로켓직구 상품을 구매 시 최대 1만원 할인 쿠폰을 적용받을 수 있습니다. 해외 직구 상품을 합리적인 가격에 구매할 수 있는 기회입니다.",
-    "affiliateUrl": "https://www.coupang.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.ddaily.co.kr/page/view/2026110313393928027",
-    "isActive": false,
-    "createdAt": "2026-11-02T05:43:51+09:00",
-    "updatedAt": "2026-11-05T16:21:43+09:00"
-  },
-  {
     "id": "gmarket-2611-bigsmile-day",
     "title": "G마켓 빅스마일데이 2주차 식품·가전 특가",
     "platform": "GMARKET",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-17T12:15:58+09:00",
     "updatedAt": "2026-12-17T12:15:58+09:00"
+  },
+  {
+    "id": "musinsa-2612-used-festival",
+    "title": "무신사 유즈드 페스티벌 최대 90% 할인",
+    "platform": "MUSINSA",
+    "category": "FASHION",
+    "startDate": "2026-12-21T00:00:00+09:00",
+    "endDate": "2026-12-30T23:59:59+09:00",
+    "discountRate": 90,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "무신사가 12월 21일부터 30일까지 '무신사 유즈드 페스티벌'을 열어 브랜드 이월·역시즌 재고를 정가 대비 최대 90% 할인한 가격에 판매해요. 9개 브랜드가 매일 오후 5시에 순차적으로 판매를 시작하고, 매일 오전 11시 선착순 1만원 쿠폰을 지급해요.",
+    "affiliateUrl": "https://www.musinsa.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.thevaluenews.co.kr/news/204497",
+    "isActive": true,
+    "createdAt": "2026-12-17T20:17:17+09:00",
+    "updatedAt": "2026-12-17T20:17:17+09:00"
   }
 ]
