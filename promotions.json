@@ -882,24 +882,6 @@
     "updatedAt": "2026-11-06T16:22:04+09:00"
   },
   {
-    "id": "elevenst-2611-cyonic-megaweek",
-    "title": "11번가 싸이닉 메가위크 기획전 최대 88% 할인",
-    "platform": "ELEVENST",
-    "category": "BEAUTY",
-    "startDate": "2026-11-06T00:00:00+09:00",
-    "endDate": "2026-11-11T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "11번가 뷰티 브랜드 싸이닉이 그랜드십일절을 맞아 최대 88% 할인 행사를 진행합니다. 구매 고객 전원에게 'UV 엑스퍼트 리페어 선 에센스' 50ml 정품을 사은품으로 제공합니다. 신한카드 또는 카카오페이머니 결제 시 8%, T멤버십 이용 시 11% 할인을 받을 수 있습니다.",
-    "affiliateUrl": "https://www.11st.co.kr",
-    "imageUrl": null,
-    "sourceUrl": "https://zdnet.co.kr/view/?no=20261106093640",
-    "isActive": false,
-    "createdAt": "2026-11-06T16:22:04+09:00",
-    "updatedAt": "2026-11-06T16:22:04+09:00"
-  },
-  {
     "id": "baemin-2611-gwangmyeong-reusable-coupon",
     "title": "배달의민족 광명시 다회용기 주문 1만원 할인",
     "platform": "BAEMIN",
@@ -2587,7 +2569,7 @@
     "affiliateUrl": "https://www.emart.com",
     "imageUrl": null,
     "sourceUrl": "https://www.thepowernews.co.kr/view.php?ud=202612011034031724de3f0aa1be_7",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-01T16:13:47+09:00",
     "updatedAt": "2026-12-01T16:13:47+09:00"
   },
@@ -3505,7 +3487,7 @@
     "affiliateUrl": "https://www.11st.co.kr",
     "imageUrl": null,
     "sourceUrl": "https://zdnet.co.kr/view/?no=20261215150940",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-15T20:19:25+09:00",
     "updatedAt": "2026-12-16T12:20:23+09:00"
   },
@@ -3565,21 +3547,21 @@
   },
   {
     "id": "kb-2612-gs25-20pct-discount",
-    "title": "GS25 KB Pay 바로할인 20%",
+    "title": "GS25 KB국민카드 바로할인 전 품목 20% 할인",
     "platform": "KB_CARD",
-    "category": "FOOD",
-    "startDate": "2026-12-17T12:00:00+09:00",
-    "endDate": "2026-12-18T13:00:00+09:00",
+    "category": "SHOPPING",
+    "startDate": "2026-12-17T00:00:00+09:00",
+    "endDate": "2026-12-18T23:59:59+09:00",
     "discountRate": 20,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "12월 17일 낮 12시부터 18일 오후 1시까지, 대상 KB국민 개인 체크카드를 KB Pay 바로할인에 등록한 뒤 GS25 매장에서 바로할인 바코드를 제시해 결제하면 20% 할인돼요. 담배·상품권과 일부 매장은 제외되며, 예산 소진 시 조기 종료될 수 있어요.",
-    "affiliateUrl": "https://m.kbcard.com/BON/DVIEW/MBBV0004?evntId=1002869&evntStsDtcd=A01&mainType=WEBVIEW",
+    "description": "KB국민카드 '바로할인' 서비스 가입 고객은 GS25 전 품목을 20% 할인받아요. 행사는 12월 17일 낮 12시부터 18일 오후 1시까지 25시간 동안이에요. GS25 '윈터 디저트 페스티벌' 상품도 할인 대상에 포함돼요.",
+    "affiliateUrl": "https://card.kbcard.com",
     "imageUrl": null,
-    "sourceUrl": "https://m.kbcard.com/BON/DVIEW/MBBV0004?evntId=1002869&evntStsDtcd=A01&mainType=WEBVIEW",
+    "sourceUrl": "https://www.choicenews.co.kr/news/articleView.html?idxno=174108",
     "isActive": true,
     "createdAt": "2026-12-17T12:15:58+09:00",
-    "updatedAt": "2026-12-17T12:15:58+09:00"
+    "updatedAt": "2026-12-18T06:09:00+09:00"
   },
   {
     "id": "musinsa-2612-used-festival",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-17T20:17:17+09:00",
     "updatedAt": "2026-12-17T20:17:17+09:00"
+  },
+  {
+    "id": "coupang-2612-nobrand-grand-open",
+    "title": "쿠팡이츠 노브랜드 그랜드 오픈 프로모션",
+    "platform": "COUPANG",
+    "category": "SHOPPING",
+    "startDate": "2026-12-17T00:00:00+09:00",
+    "endDate": "2026-12-31T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": 20000,
+    "maxDiscountAmount": 5000,
+    "description": "쿠팡이츠가 전국 156개 노브랜드 매장 배달을 시작하며 '노브랜드 그랜드 오픈 프로모션'을 12월 31일까지 진행해요.",
+    "affiliateUrl": "https://www.coupangeats.com",
+    "imageUrl": null,
+    "sourceUrl": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125437",
+    "isActive": true,
+    "createdAt": "2026-12-18T06:09:00+09:00",
+    "updatedAt": "2026-12-18T06:09:00+09:00"
   }
 ]
