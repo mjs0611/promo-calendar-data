@@ -720,24 +720,6 @@
     "updatedAt": "2026-10-30T12:17:52+09:00"
   },
   {
-    "id": "elevenst-2611-grand-silja",
-    "title": "11번가 2026 그랜드십일절 피날레",
-    "platform": "ELEVENST",
-    "category": "SHOPPING",
-    "startDate": "2026-11-11T00:00:00+09:00",
-    "endDate": "2026-11-11T23:59:59+09:00",
-    "discountRate": 89,
-    "minSpend": 50000,
-    "maxDiscountAmount": 4000,
-    "description": "11일 하루 타임딜 상품을 500여개로 늘려 최대 80% 할인 판매해요. 네파, K2, 아이더 등 아웃도어 브랜드 가을·겨울 상품은 최대 89%까지 할인돼요. 5만원 이상 구매하면 ID당 1장씩 4,000원 장바구니 할인쿠폰을 받을 수 있어요.",
-    "affiliateUrl": "https://www.11st.co.kr",
-    "imageUrl": null,
-    "sourceUrl": "https://www.asiatime.co.kr/article/20261110500070",
-    "isActive": false,
-    "createdAt": "2026-10-31T12:26:58+09:00",
-    "updatedAt": "2026-11-12T05:40:20+09:00"
-  },
-  {
     "id": "toss-2610-facepay-20pct",
     "title": "토스 페이스페이 20% 적립 (하루 최대 2,000원)",
     "platform": "TOSS",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-16T20:15:58+09:00",
     "updatedAt": "2026-12-16T20:15:58+09:00"
+  },
+  {
+    "id": "kb-2612-gs25-20pct-discount",
+    "title": "KB국민카드 GS25 전 품목 20% 할인",
+    "platform": "KB_CARD",
+    "category": "FOOD",
+    "startDate": "2026-12-17T00:00:00+09:00",
+    "endDate": "2026-12-18T23:59:59+09:00",
+    "discountRate": 20,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "KB국민카드 '바로할인' 서비스 가입 고객이 GS25에서 전 품목 20% 할인 혜택을 받을 수 있어요. 12월 17일 낮 12시부터 18일 오후 1시까지 25시간 동안 진행되며, GS25 '윈터 디저트 페스티벌' 상품도 할인 대상에 포함돼요.",
+    "affiliateUrl": "https://www.kbcard.com",
+    "imageUrl": null,
+    "sourceUrl": "http://www.choicenews.co.kr/news/articleView.html?idxno=174108",
+    "isActive": true,
+    "createdAt": "2026-12-17T12:15:58+09:00",
+    "updatedAt": "2026-12-17T12:15:58+09:00"
   }
 ]
