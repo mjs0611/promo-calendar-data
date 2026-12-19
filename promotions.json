@@ -3465,13 +3465,13 @@
     "discountRate": 90,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "무신사가 12월 21일부터 30일까지 '무신사 유즈드 페스티벌'을 열어 브랜드 이월·역시즌 재고를 정가 대비 최대 90% 할인한 가격에 판매해요. 9개 브랜드가 매일 오후 5시에 순차적으로 판매를 시작하고, 매일 오전 11시 선착순 1만원 쿠폰을 지급해요.",
+    "description": "무신사는 12월 21일 오전 11시부터 30일 오전 11시까지 '무신사 유즈드 페스티벌'에서 유즈드 개러지 세일을 열어요. 아이돈워너셀, 트립르센스, 낫온리포투데이 등 9개 브랜드가 매일 오후 5시에 한 곳씩 판매를 시작하고 정가 대비 최대 90% 할인해요. 매일 오전 11시 선착순 1만원 쿠폰, 오전 11시·오후 5시 9900원 특가, 상품 3개 이상을 10만원 이상 사면 쓰는 1만원 장바구니 쿠폰, 첫 구매 50% 할인 쿠폰도 받아요.",
     "affiliateUrl": "https://www.musinsa.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.thevaluenews.co.kr/news/204497",
+    "sourceUrl": "https://www.wolyo.co.kr/news/articleView.html?idxno=322326",
     "isActive": true,
     "createdAt": "2026-12-17T20:17:17+09:00",
-    "updatedAt": "2026-12-17T20:17:17+09:00"
+    "updatedAt": "2026-12-20T06:16:29+09:00"
   },
   {
     "id": "coupang-2612-nobrand-grand-open",
@@ -3565,7 +3565,7 @@
   },
   {
     "id": "naver-2612-touslesjours-cake",
-    "title": "뚜레쥬르 케이크 Npay 결제 50% 포인트 적립",
+    "title": "뚜레쥬르 케이크 Npay QR·삼성페이 3만원 이상 50% 포인트 적립",
     "platform": "NAVER",
     "category": "FOOD",
     "startDate": "2026-12-24T00:00:00+09:00",
@@ -3573,13 +3573,13 @@
     "discountRate": null,
     "minSpend": 30000,
     "maxDiscountAmount": null,
-    "description": "뚜레쥬르에서 케이크를 사면 구매 금액의 50%를 Npay 포인트로 적립해 줘요. Npay QR 또는 Npay X 삼성페이로 3만원 이상 결제할 때 적용되고, 기간은 12월 24일과 25일이에요.",
+    "description": "뚜레쥬르에서 12월 24일부터 25일까지 케이크를 Npay QR 또는 Npay X 삼성페이로 3만원 이상 결제하면 구매 금액의 50%를 Npay 포인트로 적립해 줘요. 적립 기준은 케이크 구매 금액이에요.",
     "affiliateUrl": "https://pay.naver.com",
     "imageUrl": null,
     "sourceUrl": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330583",
     "isActive": true,
     "createdAt": "2026-12-19T06:13:47+09:00",
-    "updatedAt": "2026-12-19T06:13:47+09:00"
+    "updatedAt": "2026-12-20T06:16:29+09:00"
   },
   {
     "id": "toss-2612-applepay-cashback",
