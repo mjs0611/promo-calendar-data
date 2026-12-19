@@ -756,24 +756,6 @@
     "updatedAt": "2026-11-04T12:13:41+09:00"
   },
   {
-    "id": "gmarket-2611-roborock-bigsmile",
-    "title": "로보락 G마켓 빅스마일데이 로봇청소기·생활가전 할인",
-    "platform": "GMARKET",
-    "category": "ELECTRONICS",
-    "startDate": "2026-11-02T00:00:00+09:00",
-    "endDate": "2026-11-13T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "로보락 'S10 MaxV Ultra Steam' 등 로봇청소기와 진공 물걸레 청소기, 무선청소기, 세탁건조기를 할인 판매해요. 11월 2일부터 13일까지 G마켓 '빅스마일데이'에서 진행해요.",
-    "affiliateUrl": null,
-    "imageUrl": null,
-    "sourceUrl": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2487071",
-    "isActive": false,
-    "createdAt": "2026-11-03T05:45:41+09:00",
-    "updatedAt": "2026-11-03T05:45:41+09:00"
-  },
-  {
     "id": "shinhan-2611-daiso-solpay",
     "title": "다이소몰 신한 SOL페이 3만원 이상 결제 1000P 적립",
     "platform": "SHINHAN_CARD",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-19T06:13:47+09:00",
     "updatedAt": "2026-12-19T06:13:47+09:00"
+  },
+  {
+    "id": "toss-2612-applepay-cashback",
+    "title": "토스뱅크 애플페이 첫 결제 캐시백",
+    "platform": "TOSS",
+    "category": "SHOPPING",
+    "startDate": "2026-12-18T00:00:00+09:00",
+    "endDate": "2027-01-07T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": 10000,
+    "maxDiscountAmount": 3000,
+    "description": "토스뱅크 체크카드로 애플페이 첫 결제 시 1만원 이상 결제하면 캐시백을 받을 수 있어요. 신규 발급 고객은 3,000원, 기존 카드 보유 고객은 1,500원을 받아요. 행사 시작 전 애플페이 결제 이력이 있거나 모임카드, 개인사업자 체크카드는 제외해요.",
+    "affiliateUrl": "https://tossbank.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.sportsseoul.com/news/read/1657632",
+    "isActive": true,
+    "createdAt": "2026-12-19T20:17:42+09:00",
+    "updatedAt": "2026-12-19T20:17:42+09:00"
   }
 ]
