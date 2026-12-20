@@ -3519,13 +3519,13 @@
     "discountRate": null,
     "minSpend": 10000,
     "maxDiscountAmount": 3000,
-    "description": "토스뱅크 체크카드로 애플페이 첫 결제 시 1만원 이상 결제하면 캐시백을 받을 수 있어요. 신규 발급 고객은 3,000원, 기존 카드 보유 고객은 1,500원을 받아요. 행사 시작 전 애플페이 결제 이력이 있거나 모임카드, 개인사업자 체크카드는 제외해요.",
+    "description": "토스뱅크 체크카드로 애플페이 첫 결제 시 1만원 이상 결제하면 캐시백을 받을 수 있어요. 신규 발급 고객은 3,000원, 기존 고객은 1,500원을 제공해요. 1인 1회 한정으로 결제 직후 토스뱅크 통장에 입금돼요.",
     "affiliateUrl": "https://tossbank.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.sportsseoul.com/news/read/1657632",
+    "sourceUrl": "https://www.bizwnews.com/news/articleView.html?idxno=155798",
     "isActive": true,
     "createdAt": "2026-12-19T20:17:42+09:00",
-    "updatedAt": "2026-12-19T20:17:42+09:00"
+    "updatedAt": "2026-12-20T16:11:47+09:00"
   },
   {
     "id": "naver-2612-baskinrobbins-cake",
