@@ -3493,7 +3493,7 @@
   },
   {
     "id": "naver-2612-touslesjours-cake",
-    "title": "뚜레쥬르 케이크 Npay QR·삼성페이 3만원 이상 50% 포인트 적립",
+    "title": "뚜레쥬르 케이크 3만 원 이상 결제 시 Npay 1만 5천 포인트 적립",
     "platform": "NAVER",
     "category": "FOOD",
     "startDate": "2026-12-24T00:00:00+09:00",
@@ -3501,13 +3501,13 @@
     "discountRate": null,
     "minSpend": 30000,
     "maxDiscountAmount": null,
-    "description": "뚜레쥬르에서 12월 24일부터 25일까지 케이크를 Npay QR 또는 Npay X 삼성페이로 3만원 이상 결제하면 구매 금액의 50%를 Npay 포인트로 적립해 줘요. 적립 기준은 케이크 구매 금액이에요.",
-    "affiliateUrl": "https://pay.naver.com",
+    "description": "12월 24~25일 행사 매장에서 케이크를 Npay 머니·포인트 QR 또는 Npay 삼성페이로 3만 원 이상 결제하면 결제액과 관계없이 1만 5천 포인트를 적립해요. 기간 내 1인 1회이며 일부 매장은 제외돼요.",
+    "affiliateUrl": "https://mkt.naver.com/event/mo/cake_26",
     "imageUrl": null,
-    "sourceUrl": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330583",
+    "sourceUrl": "https://mkt.naver.com/event/mo/cake_26",
     "isActive": true,
     "createdAt": "2026-12-19T06:13:47+09:00",
-    "updatedAt": "2026-12-20T06:16:29+09:00"
+    "updatedAt": "2026-12-20T19:24:44+09:00"
   },
   {
     "id": "toss-2612-applepay-cashback",
@@ -3529,21 +3529,21 @@
   },
   {
     "id": "naver-2612-baskinrobbins-cake",
-    "title": "배스킨라빈스 네이버페이 QR결제 30% 할인",
+    "title": "배스킨라빈스 크리스마스 케이크 2만 3천 원 이상 Npay QR 30% 할인",
     "platform": "NAVER",
     "category": "FOOD",
-    "startDate": "2026-12-19T00:00:00+09:00",
+    "startDate": "2026-12-18T00:00:00+09:00",
     "endDate": "2026-12-27T23:59:59+09:00",
     "discountRate": 30,
-    "minSpend": null,
+    "minSpend": 23000,
     "maxDiscountAmount": null,
-    "description": "12월 27일까지 전국 배스킨라빈스 매장에서 일정 금액 이상의 크리스마스 케이크를 네이버페이 QR로 결제하면 30% 할인해요. 결제 수단과 관계없이 적용되는 혜택이에요.",
-    "affiliateUrl": "https://pay.naver.com",
+    "description": "12월 18~27일 행사 매장에서 2만 3천 원 이상 크리스마스 케이크를 Npay 앱 QR(머니·포인트·카드)로 전액 결제하면 30% 할인돼요. Npay 삼성페이는 제외되며, 일부 매장에서는 적용되지 않고 재고 소진 시 조기 종료될 수 있어요.",
+    "affiliateUrl": "https://mkt.naver.com/event/mo/cake_26",
     "imageUrl": null,
-    "sourceUrl": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012521",
+    "sourceUrl": "https://mkt.naver.com/event/mo/cake_26",
     "isActive": true,
     "createdAt": "2026-12-20T12:12:40+09:00",
-    "updatedAt": "2026-12-20T12:12:40+09:00"
+    "updatedAt": "2026-12-20T19:24:44+09:00"
   },
   {
     "id": "naver-2612-t-money-charge",
