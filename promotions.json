@@ -594,24 +594,6 @@
     "updatedAt": "2026-11-02T05:43:51+09:00"
   },
   {
-    "id": "coupang-2611-jeonghan-shop",
-    "title": "쿠팡 착한상점 중소상공인 상품 10% 할인",
-    "platform": "COUPANG",
-    "category": "SHOPPING",
-    "startDate": "2026-10-29T00:00:00+09:00",
-    "endDate": "2026-11-15T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "쿠팡의 중소상공인 상생 전문관 '착한상점'이 코리아 그랜드 페스티벌에 참여해 1만여 개 상품을 할인 판매해요. 즉시할인 또는 쿠폰을 통해 10% 할인 혜택을 제공하며, 11월 15일까지 진행됩니다.",
-    "affiliateUrl": "https://www.coupang.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.ilyoweekly.co.kr/news/newsview.php?ncode=1065592683584142",
-    "isActive": false,
-    "createdAt": "2026-10-29T16:21:26+09:00",
-    "updatedAt": "2026-10-29T16:21:26+09:00"
-  },
-  {
     "id": "lotteon-2611-trademarket-discount",
     "title": "롯데온 전통시장 상품 최대 30% 할인",
     "platform": "LOTTEON",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-20T12:12:40+09:00",
     "updatedAt": "2026-12-20T12:12:40+09:00"
+  },
+  {
+    "id": "naver-2612-hiend-holiday-sale",
+    "title": "네이버 하이엔드 홀리데이+세일 최대 80% 할인",
+    "platform": "NAVER",
+    "category": "FASHION",
+    "startDate": "2026-12-17T00:00:00+09:00",
+    "endDate": "2026-12-24T23:59:59+09:00",
+    "discountRate": 80,
+    "minSpend": 100000,
+    "maxDiscountAmount": 100000,
+    "description": "코치, 몽블랑 등 명품 브랜드를 최대 80% 할인해요. 10만원 이상 결제 시 최대 10만원 할인 쿠폰을 받을 수 있어요. 네이버플러스 멤버십 회원은 일부 상품을 제외하고 결제 금액의 2%를 추가로 적립해요.",
+    "affiliateUrl": "https://www.naver.com",
+    "imageUrl": null,
+    "sourceUrl": "https://zdnet.co.kr/view/?no=20261217215908",
+    "isActive": true,
+    "createdAt": "2026-12-20T20:15:35+09:00",
+    "updatedAt": "2026-12-20T20:15:35+09:00"
   }
 ]
