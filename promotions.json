@@ -265,7 +265,7 @@
     "affiliateUrl": "https://www.kbcard.com",
     "imageUrl": null,
     "sourceUrl": "https://www.e-focus.co.kr/news/articleView.html?idxno=3003126",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-10-22T20:22:10+09:00",
     "updatedAt": "2026-10-23T20:19:12+09:00"
   },
@@ -2965,7 +2965,7 @@
     "affiliateUrl": "https://www.11st.co.kr",
     "imageUrl": null,
     "sourceUrl": "https://www.fnnews.com/news/202612110838591424",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-11T16:19:24+09:00",
     "updatedAt": "2026-12-13T12:17:43+09:00"
   },
@@ -3091,7 +3091,7 @@
     "affiliateUrl": null,
     "imageUrl": null,
     "sourceUrl": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575262309733",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-13T05:41:56+09:00",
     "updatedAt": "2026-12-13T05:41:56+09:00"
   },
@@ -3289,7 +3289,7 @@
     "affiliateUrl": "https://www.gmarket.co.kr",
     "imageUrl": null,
     "sourceUrl": "https://kbench.com/?q=node/284176",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-15T20:19:25+09:00",
     "updatedAt": "2026-12-16T12:20:23+09:00"
   },
