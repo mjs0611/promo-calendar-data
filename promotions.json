@@ -594,24 +594,6 @@
     "updatedAt": "2026-11-02T05:43:51+09:00"
   },
   {
-    "id": "coupang-2610-jeonghan-shop",
-    "title": "쿠팡 착한상점 중소상공인 상품 10% 할인",
-    "platform": "COUPANG",
-    "category": "SHOPPING",
-    "startDate": "2026-10-29T00:00:00+09:00",
-    "endDate": "2026-11-15T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "쿠팡의 중소상공인 상생 전문관 '착한상점'이 코리아 그랜드 페스티벌에 참여해 11월 15일까지 중소상공인 상품 1만여개를 할인 판매합니다. 입점 상품을 대상으로 즉시할인 또는 쿠폰을 통해 10% 할인 혜택을 제공하며, 내수 소비 촉진과 소상공인 매출 증대를 지원하기 위한 행사예요.",
-    "affiliateUrl": "https://www.coupang.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.ilyoweekly.co.kr/news/newsview.php?ncode=1065592683584142",
-    "isActive": false,
-    "createdAt": "2026-10-29T20:16:52+09:00",
-    "updatedAt": "2026-10-30T12:17:52+09:00"
-  },
-  {
     "id": "toss-2610-facepay-20pct",
     "title": "토스 페이스페이 20% 적립 (하루 최대 2,000원)",
     "platform": "TOSS",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-21T05:45:20+09:00",
     "updatedAt": "2026-12-21T05:45:20+09:00"
+  },
+  {
+    "id": "coupang-2612-christmas-gift-market",
+    "title": "쿠팡 크리스마스 선물 마켓 최대 50% 할인",
+    "platform": "COUPANG",
+    "category": "SHOPPING",
+    "startDate": "2026-12-22T00:00:00+09:00",
+    "endDate": "2026-12-24T23:59:59+09:00",
+    "discountRate": 50,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "쿠팡에서 12월 24일까지 '크리스마스 선물 마켓' 기획전을 열어요. 32만여 개 상품을 최대 50% 할인하고, 애플·삼성전자·LG전자·다이슨 등 가전·디지털 브랜드와 설화수 등 뷰티 브랜드가 참여해요. 행사 기간 매일 새로운 브랜드의 대표 상품을 할인하는 '브랜드 특가' 코너도 운영해요.",
+    "affiliateUrl": "https://www.coupang.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.reviewtimes.co.kr/news/articleView.html?idxno=13797",
+    "isActive": true,
+    "createdAt": "2026-12-22T16:18:36+09:00",
+    "updatedAt": "2026-12-22T16:18:36+09:00"
   }
 ]
