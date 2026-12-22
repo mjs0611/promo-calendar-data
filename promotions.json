@@ -612,24 +612,6 @@
     "updatedAt": "2026-10-31T16:21:58+09:00"
   },
   {
-    "id": "oliveyoung-2611-k-online-week",
-    "title": "K온라인 쇼핑주간 올리브영 해외 직구 할인",
-    "platform": "OLIVEYOUNG",
-    "category": "BEAUTY",
-    "startDate": "2026-10-29T00:00:00+09:00",
-    "endDate": "2026-11-15T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "14개 역직구 기업이 함께하는 공동 기획전 'Do it like a Korean'을 통해 상품 할인과 해외 배송비 절감 등 구매 혜택을 받을 수 있어요.",
-    "affiliateUrl": "https://www.oliveyoung.co.kr",
-    "imageUrl": null,
-    "sourceUrl": "https://www.mt.co.kr/amp/economy/2026/11/02/2026110216015723767",
-    "isActive": false,
-    "createdAt": "2026-11-02T20:15:34+09:00",
-    "updatedAt": "2026-11-04T12:13:41+09:00"
-  },
-  {
     "id": "musinsa-2611-k-online-week",
     "title": "K온라인 쇼핑주간 무신사 해외 직구 할인",
     "platform": "MUSINSA",
@@ -3591,12 +3573,30 @@
     "discountRate": 50,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "쿠팡에서 12월 24일까지 '크리스마스 선물 마켓' 기획전을 열어요. 32만여 개 상품을 최대 50% 할인하고, 애플·삼성전자·LG전자·다이슨 등 가전·디지털 브랜드와 설화수 등 뷰티 브랜드가 참여해요. 행사 기간 매일 새로운 브랜드의 대표 상품을 할인하는 '브랜드 특가' 코너도 운영해요.",
+    "description": "쿠팡 '크리스마스 선물 마켓'에서 32만여 개 상품을 최대 50% 할인된 가격에 판매해요. 12월 24일까지 진행되며, 하루 동안 할인된 가격에 대표 상품을 만나볼 수 있어요.",
     "affiliateUrl": "https://www.coupang.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.reviewtimes.co.kr/news/articleView.html?idxno=13797",
+    "sourceUrl": "https://www.financialpost.co.kr/news/articleView.html?idxno=307968",
     "isActive": true,
     "createdAt": "2026-12-22T16:18:36+09:00",
-    "updatedAt": "2026-12-22T16:18:36+09:00"
+    "updatedAt": "2026-12-22T20:18:12+09:00"
+  },
+  {
+    "id": "kurly-2612-monalisa-jumbo-wetwipes",
+    "title": "모나리자 빅 사이즈 점보 물티슈 15% 할인",
+    "platform": "KURLY",
+    "category": "LIVING",
+    "startDate": "2026-12-21T00:00:00+09:00",
+    "endDate": "2026-12-28T23:59:59+09:00",
+    "discountRate": 15,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "모나리자 '빅 사이즈 점보 물티슈'를 컬리에서 구매할 때 15% 할인 쿠폰을 적용해요.",
+    "affiliateUrl": "https://www.kurly.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516594",
+    "isActive": true,
+    "createdAt": "2026-12-22T20:18:12+09:00",
+    "updatedAt": "2026-12-22T20:18:12+09:00"
   }
 ]
