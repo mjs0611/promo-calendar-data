@@ -612,24 +612,6 @@
     "updatedAt": "2026-10-31T16:21:58+09:00"
   },
   {
-    "id": "musinsa-2611-k-online-week",
-    "title": "K온라인 쇼핑주간 무신사 해외 직구 할인",
-    "platform": "MUSINSA",
-    "category": "FASHION",
-    "startDate": "2026-10-29T00:00:00+09:00",
-    "endDate": "2026-11-15T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "14개 역직구 기업이 함께하는 공동 기획전 'Do it like a Korean'을 통해 상품 할인과 해외 배송비 절감 등 구매 혜택을 받을 수 있어요.",
-    "affiliateUrl": "https://www.musinsa.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.mt.co.kr/amp/economy/2026/11/02/2026110216015723767",
-    "isActive": false,
-    "createdAt": "2026-11-02T20:15:34+09:00",
-    "updatedAt": "2026-11-04T12:13:41+09:00"
-  },
-  {
     "id": "shinhan-2611-daiso-solpay",
     "title": "다이소몰 신한 SOL페이 3만원 이상 결제 1000P 적립",
     "platform": "SHINHAN_CARD",
@@ -826,24 +808,6 @@
     "isActive": true,
     "createdAt": "2026-11-09T16:17:41+09:00",
     "updatedAt": "2026-11-12T05:40:20+09:00"
-  },
-  {
-    "id": "samsung-2611-cuckoo-korea-grand-festival",
-    "title": "쿠쿠 코리아 그랜드 페스티벌 가전 최대 73% 할인",
-    "platform": "SAMSUNG_CARD",
-    "category": "ELECTRONICS",
-    "startDate": "2026-10-29T00:00:00+09:00",
-    "endDate": "2026-11-15T23:59:59+09:00",
-    "discountRate": 73,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "쿠쿠는 10월29일부터 11월15일까지 이어지는 코리아 그랜드 페스티벌에 참여해 밥솥, 청소기, 정수기 등 인기 가전을 최대 73% 할인 판매해요. 기간 한정으로 할인 쿠폰과 포인트 추가 지급 혜택도 제공해요.",
-    "affiliateUrl": "https://www.samsungcard.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.newstap.co.kr/news/articleView.html?idxno=337141",
-    "isActive": false,
-    "createdAt": "2026-11-09T16:17:41+09:00",
-    "updatedAt": "2026-11-10T05:39:10+09:00"
   },
   {
     "id": "toss-2611-dmall-blackfriday",
@@ -1633,7 +1597,7 @@
     "affiliateUrl": "https://www.toss.com",
     "imageUrl": null,
     "sourceUrl": "https://www.dailypharm.com/user/news/344852",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-21T12:11:49+09:00",
     "updatedAt": "2026-11-21T12:11:49+09:00"
   },
@@ -1651,7 +1615,7 @@
     "affiliateUrl": "https://www.kbcard.com",
     "imageUrl": null,
     "sourceUrl": "https://www.dailypharm.com/user/news/344852",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-21T12:11:49+09:00",
     "updatedAt": "2026-11-21T12:11:49+09:00"
   },
@@ -1669,7 +1633,7 @@
     "affiliateUrl": "https://www.shinhan.com",
     "imageUrl": null,
     "sourceUrl": "https://www.dailypharm.com/user/news/344852",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-21T12:11:49+09:00",
     "updatedAt": "2026-11-21T12:11:49+09:00"
   },
@@ -1687,7 +1651,7 @@
     "affiliateUrl": "https://www.hyundaicard.com",
     "imageUrl": null,
     "sourceUrl": "https://www.dailypharm.com/user/news/344852",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-21T12:11:49+09:00",
     "updatedAt": "2026-11-21T12:11:49+09:00"
   },
@@ -3598,5 +3562,41 @@
     "isActive": true,
     "createdAt": "2026-12-22T20:18:12+09:00",
     "updatedAt": "2026-12-22T20:18:12+09:00"
+  },
+  {
+    "id": "ssg-2612-goodbye-shinsegae",
+    "title": "신세계몰 '굿바이 2026, 헬로 신세계' 최대 75% 할인",
+    "platform": "SSG",
+    "category": "SHOPPING",
+    "startDate": "2026-12-21T00:00:00+09:00",
+    "endDate": "2026-12-27T23:59:59+09:00",
+    "discountRate": 75,
+    "minSpend": 10000,
+    "maxDiscountAmount": null,
+    "description": "방한 의류와 연말 선물용 뷰티, 새해맞이 리빙 상품을 최대 75% 할인해요. 1만 원 이상 결제 시 신세계몰에서는 7%, 신세계백화점몰에서는 8% 상품 할인쿠폰을 사용할 수 있어요. 행사 기간 쿠폰을 발급 횟수 제한 없이 제공해요.",
+    "affiliateUrl": null,
+    "imageUrl": null,
+    "sourceUrl": "https://www.diarypoint.com/news/articleView.html?idxno=8347",
+    "isActive": true,
+    "createdAt": "2026-12-23T05:42:27+09:00",
+    "updatedAt": "2026-12-23T05:42:27+09:00"
+  },
+  {
+    "id": "coupang-2612-eats-grocery-festa",
+    "title": "쿠팡이츠 '이츠 장보기 페스타' 매일 최대 1만원 할인 쿠폰",
+    "platform": "COUPANG",
+    "category": "FOOD",
+    "startDate": "2026-12-21T00:00:00+09:00",
+    "endDate": "2026-12-27T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": 10000,
+    "description": "매일 1회 참여할 수 있는 100% 당첨 쿠폰 이벤트에서 최대 1만원 할인 쿠폰을 제공해요. 이마트에브리데이·GS더프레시·롯데슈퍼 등이 참여하는 '깜짝딜'에서는 필수 식재료를 특가로 판매해요.",
+    "affiliateUrl": null,
+    "imageUrl": null,
+    "sourceUrl": "https://www.diarypoint.com/news/articleView.html?idxno=8345",
+    "isActive": true,
+    "createdAt": "2026-12-23T05:42:27+09:00",
+    "updatedAt": "2026-12-23T05:42:27+09:00"
   }
 ]
