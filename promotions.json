@@ -3357,13 +3357,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": 10000,
-    "description": "파리바게뜨에서 프로모션 대상 케이크를 네이버페이 QR로 결제하면 1만원 할인받을 수 있어요. 혜택은 12월 21일부터 25일까지 제공해요.",
-    "affiliateUrl": "https://pay.naver.com",
+    "description": "파리바게뜨 홀리데이 케이크를 네이버페이 QR로 결제하면 1만원 즉시 할인돼요. 멤버십이나 통신사 혜택과 중복하면 최대 15%까지 할인받을 수 있어요.",
+    "affiliateUrl": "https://www.naver.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.nanumy.co.kr/news/articleView.html?idxno=4012521",
+    "sourceUrl": "https://www.diarypoint.com/news/articleView.html?idxno=8331",
     "isActive": true,
     "createdAt": "2026-12-19T06:13:47+09:00",
-    "updatedAt": "2026-12-21T05:45:20+09:00"
+    "updatedAt": "2026-12-23T12:19:52+09:00"
   },
   {
     "id": "naver-2612-pariscroissant-cake",
@@ -3392,14 +3392,14 @@
     "endDate": "2026-12-25T23:59:59+09:00",
     "discountRate": null,
     "minSpend": 30000,
-    "maxDiscountAmount": null,
-    "description": "12월 24~25일 행사 매장에서 케이크를 Npay 머니·포인트 QR 또는 Npay 삼성페이로 3만 원 이상 결제하면 결제액과 관계없이 1만 5천 포인트를 적립해요. 기간 내 1인 1회이며 일부 매장은 제외돼요.",
-    "affiliateUrl": "https://mkt.naver.com/event/mo/cake_26",
+    "maxDiscountAmount": 15000,
+    "description": "뚜레쥬르 홀리데이 케이크를 네이버페이로 3만원 이상 결제하면 1만5000원 상당 포인트가 적립돼요. 사전예약은 22일 마감하고 24~25일 매장에서 수령해요.",
+    "affiliateUrl": "https://www.naver.com",
     "imageUrl": null,
-    "sourceUrl": "https://mkt.naver.com/event/mo/cake_26",
+    "sourceUrl": "https://www.diarypoint.com/news/articleView.html?idxno=8331",
     "isActive": true,
     "createdAt": "2026-12-19T06:13:47+09:00",
-    "updatedAt": "2026-12-20T19:24:44+09:00"
+    "updatedAt": "2026-12-23T12:19:52+09:00"
   },
   {
     "id": "toss-2612-applepay-cashback",
@@ -3537,13 +3537,13 @@
     "discountRate": 50,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "쿠팡 '크리스마스 선물 마켓'에서 32만여 개 상품을 최대 50% 할인된 가격에 판매해요. 12월 24일까지 진행되며, 하루 동안 할인된 가격에 대표 상품을 만나볼 수 있어요.",
+    "description": "쿠팡에서 32만여개 상품을 최대 50% 할인하는 '크리스마스 선물 마켓'을 진행해요. 24일까지 진행되며 선물 수요에 맞춰 다양한 상품을 만나볼 수 있어요.",
     "affiliateUrl": "https://www.coupang.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.financialpost.co.kr/news/articleView.html?idxno=307968",
+    "sourceUrl": "https://www.wikitree.co.kr/articles/1185230",
     "isActive": true,
     "createdAt": "2026-12-22T16:18:36+09:00",
-    "updatedAt": "2026-12-22T20:18:12+09:00"
+    "updatedAt": "2026-12-23T12:19:52+09:00"
   },
   {
     "id": "kurly-2612-monalisa-jumbo-wetwipes",
@@ -3590,13 +3590,13 @@
     "endDate": "2026-12-27T23:59:59+09:00",
     "discountRate": null,
     "minSpend": null,
-    "maxDiscountAmount": 10000,
-    "description": "매일 1회 참여할 수 있는 100% 당첨 쿠폰 이벤트에서 최대 1만원 할인 쿠폰을 제공해요. 이마트에브리데이·GS더프레시·롯데슈퍼 등이 참여하는 '깜짝딜'에서는 필수 식재료를 특가로 판매해요.",
-    "affiliateUrl": null,
+    "maxDiscountAmount": null,
+    "description": "쿠팡이츠에서 연말 장보기와 선물 수요를 겨냥해 '이츠 장보기 페스타'를 진행해요. 매일 1회 참여할 수 있는 100% 당첨 할인쿠폰 이벤트로 최대 1만원 할인을 받을 수 있어요.",
+    "affiliateUrl": "https://www.coupang.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.diarypoint.com/news/articleView.html?idxno=8345",
+    "sourceUrl": "https://www.wikitree.co.kr/articles/1185230",
     "isActive": true,
     "createdAt": "2026-12-23T05:42:27+09:00",
-    "updatedAt": "2026-12-23T05:42:27+09:00"
+    "updatedAt": "2026-12-23T12:19:52+09:00"
   }
 ]
