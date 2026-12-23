@@ -828,24 +828,6 @@
     "updatedAt": "2026-11-10T05:39:10+09:00"
   },
   {
-    "id": "hanatour-2611-free-travel-allinweek",
-    "title": "하나투어 자유여행 올인위크 항공·호텔 할인",
-    "platform": "NAVER",
-    "category": "TRAVEL",
-    "startDate": "2026-11-09T00:00:00+09:00",
-    "endDate": "2026-11-15T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "하나투어 자유여행 올인위크 기간 동안 항공권을 최대 4만원, 호텔을 최대 13% 할인된 가격으로 예약하실 수 있어요. 현지투어는 선착순으로 최대 50% 할인되며, 추첨을 통해 네이버페이 3만원권 등 다양한 경품도 제공됩니다.",
-    "affiliateUrl": "https://www.naver.com",
-    "imageUrl": null,
-    "sourceUrl": "https://thetravelnews.co.kr/2026/11/hanatour-free-travel-allinweek-november-2026/",
-    "isActive": false,
-    "createdAt": "2026-11-10T16:17:58+09:00",
-    "updatedAt": "2026-11-10T16:17:58+09:00"
-  },
-  {
     "id": "shinhan-2611-solpay-gohyang",
     "title": "신한 SOL페이 고향사랑기부 10% 포인트 적립",
     "platform": "SHINHAN_CARD",
@@ -3598,5 +3580,23 @@
     "isActive": true,
     "createdAt": "2026-12-23T05:42:27+09:00",
     "updatedAt": "2026-12-23T12:19:52+09:00"
+  },
+  {
+    "id": "yogiyo-2612-pizzahut-christmas",
+    "title": "피자헛 요기요 크리스마스 포장 최대 2만3400원 할인",
+    "platform": "YOGIYO",
+    "category": "FOOD",
+    "startDate": "2026-12-23T00:00:00+09:00",
+    "endDate": "2026-12-25T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "12월 23일부터 25일까지 요기요에서 피자헛 전 메뉴 포장 주문 시 1만5000원 즉시 할인해요. 세트 메뉴 추가 할인과 하루 200장 한정 4000원 쿠폰을 더하면 최대 2만3400원까지 절약할 수 있어요.",
+    "affiliateUrl": "https://www.yogiyo.co.kr",
+    "imageUrl": null,
+    "sourceUrl": "https://www.newswhoplus.com/news/articleView.html?idxno=77847",
+    "isActive": true,
+    "createdAt": "2026-12-23T16:15:03+09:00",
+    "updatedAt": "2026-12-23T16:15:03+09:00"
   }
 ]
