@@ -972,24 +972,6 @@
     "updatedAt": "2026-11-16T16:15:06+09:00"
   },
   {
-    "id": "kurly-2611-sentian24-grand-beauty",
-    "title": "센텔리안24 컬리 그랜드 뷰티페스타 온라인 기획전",
-    "platform": "KURLY",
-    "category": "BEAUTY",
-    "startDate": "2026-11-16T00:00:00+09:00",
-    "endDate": "2026-11-19T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "센텔리안24는 컬리 '그랜드 뷰티컬리페스타' 온라인 기획전에 참여하여 11월 19일까지 구매 혜택을 제공합니다. 4만원 이상 구매 시 사용 가능한 20% 할인 쿠폰을 지급하며, DDP 현장 부스 체험과 함께 온라인 쇼핑을 즐길 수 있습니다. 이번 행사는 11월 9일부터 시작되어 19일까지 진행되며, 더마코스메틱 브랜드의 다양한 상품을 할인된 가격에 만나볼 수 있어요.",
-    "affiliateUrl": "https://www.kurly.com",
-    "imageUrl": null,
-    "sourceUrl": "http://www.dailypop.kr/news/articleView.html?idxno=104560",
-    "isActive": false,
-    "createdAt": "2026-11-16T12:18:56+09:00",
-    "updatedAt": "2026-11-16T12:18:56+09:00"
-  },
-  {
     "id": "samsung-2611-mudutoer-megasale",
     "title": "모두투어 2026 메가세일 삼성카드 결제 할인",
     "platform": "SAMSUNG_CARD",
@@ -1023,24 +1005,6 @@
     "sourceUrl": "http://www.newslock.co.kr/news/articleView.html?idxno=140221",
     "isActive": false,
     "createdAt": "2026-11-16T20:12:46+09:00",
-    "updatedAt": "2026-11-17T12:27:49+09:00"
-  },
-  {
-    "id": "gmarket-2611-kkeutjang-sale",
-    "title": "G마켓 끝장세일 최대 80% 할인",
-    "platform": "GMARKET",
-    "category": "SHOPPING",
-    "startDate": "2026-11-17T00:00:00+09:00",
-    "endDate": "2026-11-19T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "G마켓이 19일까지 겨울철 쇼핑 수요를 겨냥한 '끝장세일'을 진행해요. 온열매트, 가습기 등 겨울 가전부터 방한패션, 보습 화장품, 침구까지 최대 80% 할인가에 판매하며, 상품에 따라 사은품 증정 및 1+1 혜택도 제공해요. 매일 달라지는 '오늘의 끝장특가'와 '오늘의 끝장 브랜드'를 통해 다양한 인기 상품을 만나볼 수 있어요.",
-    "affiliateUrl": "https://www.gmarket.co.kr",
-    "imageUrl": null,
-    "sourceUrl": "https://www.dailian.co.kr/news/view/1715836/G%EB%A7%88%EC%BC%93-%EB%81%9D%EC%9E%A5%EC%84%B8%EC%9D%BC-%EC%B5%9C%EB%8C%80-80-%ED%95%A0%EC%9D%B8-2026",
-    "isActive": false,
-    "createdAt": "2026-11-17T12:27:49+09:00",
     "updatedAt": "2026-11-17T12:27:49+09:00"
   },
   {
@@ -3598,5 +3562,41 @@
     "isActive": true,
     "createdAt": "2026-12-24T16:13:51+09:00",
     "updatedAt": "2026-12-24T16:13:51+09:00"
+  },
+  {
+    "id": "ssg-2612-ssg7club-week",
+    "title": "SSG닷컴 쓱7클럽 위크 홈파티 먹거리 최대 50% 할인",
+    "platform": "SSG",
+    "category": "FOOD",
+    "startDate": "2026-12-24T00:00:00+09:00",
+    "endDate": "2026-12-30T23:59:59+09:00",
+    "discountRate": 50,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "SSG닷컴에서 12월 30일까지 '쓱7클럽 위크'를 진행해요. 소바바 황금홀릭후라이드 순살치킨 1개 구매 시 1개 증정, 고메 함박스테이크와 토마토 미트볼 2개 구매 시 50% 할인 등 홈파티 먹거리를 최대 50% 할인해요. 멤버십 회원이 행사 카드로 결제하면 최대 8% 청구할인 혜택도 받을 수 있어요.",
+    "affiliateUrl": "https://www.ssg.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.yna.co.kr/view/AKR20261223144400030",
+    "isActive": true,
+    "createdAt": "2026-12-24T20:17:49+09:00",
+    "updatedAt": "2026-12-24T20:17:49+09:00"
+  },
+  {
+    "id": "elevenst-2612-christmas-wish-market",
+    "title": "11번가 크리스마스 위시 마켓 인기 선물 상품 할인",
+    "platform": "ELEVENST",
+    "category": "SHOPPING",
+    "startDate": "2026-12-24T00:00:00+09:00",
+    "endDate": "2026-12-25T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "11번가에서 12월 25일까지 '크리스마스 위시 마켓' 기획전을 진행해요. 레고, 포켓몬 카드, 게임기 등 인기 선물 상품을 할인 판매해요.",
+    "affiliateUrl": "https://www.11st.co.kr",
+    "imageUrl": null,
+    "sourceUrl": "https://www.inews24.com/view/9991213",
+    "isActive": true,
+    "createdAt": "2026-12-24T20:17:49+09:00",
+    "updatedAt": "2026-12-24T20:17:49+09:00"
   }
 ]
