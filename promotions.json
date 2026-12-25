@@ -3177,13 +3177,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": 10000,
-    "description": "파리바게뜨 홀리데이 케이크를 네이버페이 QR로 결제하면 1만원 즉시 할인돼요. 멤버십이나 통신사 혜택과 중복하면 최대 15%까지 할인받을 수 있어요.",
+    "description": "파리바게뜨에서 네이버페이 QR 결제 시 1만 원 즉시 할인해요. 멤버십이나 통신사 혜택과 중복 시 최대 15%까지 할인받을 수 있어요. 22일부터는 해피포인트 플러스 결제 선착순 최대 50% 혜택도 적용돼요.",
     "affiliateUrl": "https://www.naver.com",
     "imageUrl": null,
     "sourceUrl": "https://www.diarypoint.com/news/articleView.html?idxno=8331",
     "isActive": true,
     "createdAt": "2026-12-19T06:13:47+09:00",
-    "updatedAt": "2026-12-23T12:19:52+09:00"
+    "updatedAt": "2026-12-25T12:15:48+09:00"
   },
   {
     "id": "naver-2612-pariscroissant-cake",
@@ -3213,13 +3213,13 @@
     "discountRate": null,
     "minSpend": 30000,
     "maxDiscountAmount": 15000,
-    "description": "뚜레쥬르 홀리데이 케이크를 네이버페이로 3만원 이상 결제하면 1만5000원 상당 포인트가 적립돼요. 사전예약은 22일 마감하고 24~25일 매장에서 수령해요.",
+    "description": "뚜레쥬르에서 네이버페이 3만 원 이상 결제 시 1만 5천 포인트를 적립해요. 22일부터 25일까지 해피포인트 플러스 결제 고객에게는 선착순 최대 50% 혜택이 추가로 적용돼요. 홀리데이 케이크 사전예약은 22일 마감돼요.",
     "affiliateUrl": "https://www.naver.com",
     "imageUrl": null,
     "sourceUrl": "https://www.diarypoint.com/news/articleView.html?idxno=8331",
     "isActive": true,
     "createdAt": "2026-12-19T06:13:47+09:00",
-    "updatedAt": "2026-12-23T12:19:52+09:00"
+    "updatedAt": "2026-12-25T12:15:48+09:00"
   },
   {
     "id": "toss-2612-applepay-cashback",
@@ -3429,13 +3429,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": 15000,
-    "description": "피자헛이 요기요에서 크리스마스 당일인 25일까지 전 메뉴 포장 주문 시 1만5000원 할인 혜택을 제공해요. 2만8900원 이상 포장 주문 시 할인 쿠폰이 자동으로 적용돼요.",
+    "description": "요기요에서 피자헛 전 메뉴 포장 주문 시 1만 5천 원 할인해요. 2만 8천 9백 원 이상 주문하면 할인 쿠폰이 자동으로 적용돼요. 23일부터 25일까지 사흘간 진행돼요.",
     "affiliateUrl": "https://www.yogiyo.com",
     "imageUrl": null,
     "sourceUrl": "https://www.segye.com/newsView/20261223512696",
     "isActive": true,
     "createdAt": "2026-12-23T16:15:03+09:00",
-    "updatedAt": "2026-12-24T16:13:51+09:00"
+    "updatedAt": "2026-12-25T12:15:48+09:00"
   },
   {
     "id": "kurly-2612-chef-gift-rmr",
@@ -3518,32 +3518,32 @@
     "endDate": "2026-12-31T23:59:59+09:00",
     "discountRate": 15,
     "minSpend": 10000,
-    "maxDiscountAmount": 1000000,
-    "description": "하이마트에서 1만 원 이상 Npay 결제 시 15% 즉시 할인해요. 주문당 최대 100만 원까지 적용되며, 실명인증 기준 1인당 1회만 받을 수 있어요. 예산 소진 시 조기 종료될 수 있어요.",
+    "maxDiscountAmount": null,
+    "description": "하이마트에서 1만 원 이상 Npay 결제 시 15% 즉시 할인해요. 주문당 최대 100만 원까지 적용되며, 실명인증 기준 1인당 1회만 받을 수 있어요. 예산이 소진되면 조기 종료될 수 있어요.",
     "affiliateUrl": "https://www.ssg.com",
     "imageUrl": null,
     "sourceUrl": "https://dazabi.com/gesipan/fc_forum/view.php?id=1644",
     "isActive": true,
     "createdAt": "2026-12-24T16:13:51+09:00",
-    "updatedAt": "2026-12-24T16:13:51+09:00"
+    "updatedAt": "2026-12-25T12:15:48+09:00"
   },
   {
     "id": "ssg-2612-33rd-anniversary-sale",
     "title": "이마트 창립 33주년 2차 할인 행사",
     "platform": "SSG",
-    "category": "FOOD",
+    "category": "LIVING",
     "startDate": "2026-12-24T00:00:00+09:00",
     "endDate": "2026-12-30T23:59:59+09:00",
     "discountRate": 30,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "이마트 창립 33주년을 맞아 12월 24일부터 30일까지 2차 할인 행사를 진행해요. 24~25일 한우 등심·채끝은 신세계포인트 적립 시 30% 할인하고, 호주산 블랙앵거스 윗등심살은 50% 할인된 100g당 2,990원에 판매해요. 연말 한정 달링다운 와규 플래터와 특선 홈파티 모둠회 등 다양한 식재료도 할인된 가격에 만나볼 수 있어요.",
+    "description": "이마트 창립 33주년 2차 할인 행사로 24일부터 30일까지 진행돼요. 24일부터 25일까지 한우 등심·채끝과 탄탄포크 삼겹살·목심을 신세계포인트 적립 시 30% 할인해요. 문구·완구 10만 원 이상 결제 시 선착순 4,000명에게 e머니 1만 점 적립 혜택도 제공해요.",
     "affiliateUrl": "https://www.ssg.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.mhj21.com/news/articleView.html?idxno=255521",
+    "sourceUrl": "https://www.ekn.kr/web/view.php?key=20261223020287121",
     "isActive": true,
     "createdAt": "2026-12-24T16:13:51+09:00",
-    "updatedAt": "2026-12-24T16:13:51+09:00"
+    "updatedAt": "2026-12-25T12:15:48+09:00"
   },
   {
     "id": "ssg-2612-ssg7club-week",
