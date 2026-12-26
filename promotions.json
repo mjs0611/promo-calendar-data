@@ -972,24 +972,6 @@
     "updatedAt": "2026-11-17T12:27:49+09:00"
   },
   {
-    "id": "naver-2611-k-bakery-festival",
-    "title": "네이버페이 K-베이커리 페스티벌 페이스사인 10% 적립",
-    "platform": "NAVER",
-    "category": "FOOD",
-    "startDate": "2026-11-18T00:00:00+09:00",
-    "endDate": "2026-11-20T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "서울 광화문광장에서 열리는 K-베이커리 페스티벌에서 네이버페이 페이스사인 결제를 이용하면 구매금액의 10%를 포인트로 적립해요. 전국 110여 개 베이커리 브랜드가 참여하는 행사로, 11월 18일부터 20일까지 진행됩니다.",
-    "affiliateUrl": "https://pay.naver.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.e-science.co.kr/news/articleView.html?idxno=139950",
-    "isActive": false,
-    "createdAt": "2026-11-17T12:27:49+09:00",
-    "updatedAt": "2026-11-19T12:18:38+09:00"
-  },
-  {
     "id": "kurly-2611-jeju-local-brand",
     "title": "컬리 제주 로컬브랜드 특별기획전 30% 할인",
     "platform": "KURLY",
@@ -1183,7 +1165,7 @@
     "affiliateUrl": "https://www.lotteon.com",
     "imageUrl": null,
     "sourceUrl": "https://www.newsquest.co.kr/news/articleView.html?idxno=305356",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-19T16:10:45+09:00",
     "updatedAt": "2026-11-20T16:15:41+09:00"
   },
@@ -2623,7 +2605,7 @@
     "affiliateUrl": "https://www.samsungcard.com",
     "imageUrl": null,
     "sourceUrl": "https://www.lcnews.co.kr/news/articleView.html?idxno=212895",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-10T16:16:24+09:00",
     "updatedAt": "2026-12-10T20:14:16+09:00"
   },
@@ -3511,21 +3493,21 @@
   },
   {
     "id": "ssg-2612-33rd-anniversary-sale",
-    "title": "이마트 창립 33주년 2차 할인 행사",
+    "title": "이마트 창립 33주년 2차 할인 행사 최대 50% 할인",
     "platform": "SSG",
-    "category": "LIVING",
+    "category": "SHOPPING",
     "startDate": "2026-12-24T00:00:00+09:00",
     "endDate": "2026-12-30T23:59:59+09:00",
-    "discountRate": 30,
+    "discountRate": 50,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "이마트 창립 33주년 2차 할인 행사로 24일부터 30일까지 진행돼요. 24일부터 25일까지 한우 등심·채끝과 탄탄포크 삼겹살·목심을 신세계포인트 적립 시 30% 할인해요. 문구·완구 10만 원 이상 결제 시 선착순 4,000명에게 e머니 1만 점 적립 혜택도 제공해요.",
+    "description": "이마트가 온·오프라인에서 창립 33주년 2차 할인 행사를 진행해요. 축·수산품을 비롯한 연말 홈파티 먹거리, 크리스마스 케이크, 선물용 완구 등을 최대 50% 할인해요.",
     "affiliateUrl": "https://www.ssg.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.ekn.kr/web/view.php?key=20261223020287121",
+    "sourceUrl": "http://www.inews24.com/view/9991213",
     "isActive": true,
     "createdAt": "2026-12-24T16:13:51+09:00",
-    "updatedAt": "2026-12-25T12:15:48+09:00"
+    "updatedAt": "2026-12-27T05:42:37+09:00"
   },
   {
     "id": "ssg-2612-ssg7club-week",
@@ -3598,5 +3580,23 @@
     "isActive": false,
     "createdAt": "2026-12-26T05:51:45+09:00",
     "updatedAt": "2026-12-26T05:51:45+09:00"
+  },
+  {
+    "id": "naver-2612-korea-grand-sale",
+    "title": "네이버 지도 '2027 코리아그랜드세일' 체험 상품 최대 99% 할인",
+    "platform": "NAVER",
+    "category": "TRAVEL",
+    "startDate": "2026-12-23T00:00:00+09:00",
+    "endDate": "2027-02-13T23:59:59+09:00",
+    "discountRate": 99,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "description": "네이버 지도는 '100원딜 이벤트'로 한식 요리 강습과 양조장 체험 상품 등을 최대 99% 할인해요. 약 150개 지역 맛집에서 쓸 수 있는 할인권도 최대 5000매 배포해요.",
+    "affiliateUrl": null,
+    "imageUrl": null,
+    "sourceUrl": "https://biz.heraldcorp.com/article/10979553",
+    "isActive": true,
+    "createdAt": "2026-12-27T05:42:37+09:00",
+    "updatedAt": "2026-12-27T05:42:37+09:00"
   }
 ]
