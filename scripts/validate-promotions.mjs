@@ -18,6 +18,10 @@ const PLATFORMS = new Set([
   'SHINHAN_CARD',
   'KB_CARD',
 ])
+const PAY_METHODS = new Set([
+  '토스페이', '토스 페이스페이', '네이버페이', '네이버페이 QR 결제', '카카오페이', '삼성페이', '애플페이',
+  '현대카드', '삼성카드', '신한카드', 'KB국민카드', 'BC카드', '쿠팡 와우카드',
+])
 const CATEGORIES = new Set([
   'SHOPPING',
   'FOOD',
@@ -67,6 +71,7 @@ data.forEach((p, i) => {
   if (!isUrl(p.sourceUrl)) errors.push(`${at}: sourceUrl(출처 URL) 필수`)
   if (p.affiliateUrl != null && !isUrl(p.affiliateUrl)) errors.push(`${at}: affiliateUrl 형식 오류`)
   if (typeof p.isActive !== 'boolean') errors.push(`${at}: isActive가 boolean이 아님`)
+  if (p.payMethod != null && !PAY_METHODS.has(p.payMethod)) errors.push(`${at}: payMethod 허용 외 값`)
   for (const numField of ['minSpend', 'maxDiscountAmount']) {
     if (p[numField] != null && (typeof p[numField] !== 'number' || p[numField] <= 0)) {
       errors.push(`${at}: ${numField}는 양수 또는 null`)
