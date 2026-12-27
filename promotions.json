@@ -760,7 +760,7 @@
     "affiliateUrl": "https://www.shinhan.com",
     "imageUrl": null,
     "sourceUrl": "https://www.newspim.com/news/view/20261111000503",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-11-11T12:16:26+09:00",
     "updatedAt": "2026-12-27T11:33:19+09:00",
     "payMethod": null
@@ -2800,7 +2800,7 @@
     "affiliateUrl": "https://www.baemin.com",
     "imageUrl": null,
     "sourceUrl": "https://www.mk.co.kr/news/business/12233406",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-14T16:18:33+09:00",
     "updatedAt": "2026-12-27T11:33:19+09:00",
     "payMethod": null
@@ -2946,7 +2946,7 @@
     "affiliateUrl": "https://www.coupang.com/",
     "imageUrl": null,
     "sourceUrl": "https://www.wsobi.com/news/articleView.html?idxno=400472",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-16T05:45:23+09:00",
     "updatedAt": "2026-12-27T11:33:19+09:00",
     "payMethod": null
@@ -3149,7 +3149,7 @@
     "affiliateUrl": "https://mkt.naver.com/event/mo/cake_26",
     "imageUrl": null,
     "sourceUrl": "https://mkt.naver.com/event/mo/cake_26",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-20T12:12:40+09:00",
     "updatedAt": "2026-12-27T11:33:19+09:00",
     "payMethod": "네이버페이 QR 결제"
@@ -3298,7 +3298,7 @@
     "affiliateUrl": null,
     "imageUrl": null,
     "sourceUrl": "https://www.diarypoint.com/news/articleView.html?idxno=8347",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-23T05:42:27+09:00",
     "updatedAt": "2026-12-27T11:33:19+09:00",
     "payMethod": null
@@ -3317,7 +3317,7 @@
     "affiliateUrl": "https://www.coupang.com",
     "imageUrl": null,
     "sourceUrl": "https://www.wikitree.co.kr/articles/1185230",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-23T05:42:27+09:00",
     "updatedAt": "2026-12-27T11:33:19+09:00",
     "payMethod": null
@@ -3391,7 +3391,7 @@
     "affiliateUrl": "https://www.toss.com",
     "imageUrl": null,
     "sourceUrl": "https://newsnjeju.com/news/articleView.html?idxno=307746",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-24T12:21:31+09:00",
     "updatedAt": "2026-12-27T20:13:44+09:00"
   },
@@ -3489,7 +3489,7 @@
   },
   {
     "id": "oliveyoung-2612-harrypotter-collab",
-    "title": "올리브영 해리포터 협업 팝업스토어 및 기획전",
+    "title": "올리브영 해리포터 협업 캠페인·팝업스토어",
     "platform": "OLIVEYOUNG",
     "category": "BEAUTY",
     "startDate": "2026-12-31T00:00:00+09:00",
@@ -3497,13 +3497,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "CJ올리브영이 워너브러더스 글로벌 컨슈머 프로덕트와 협업해 해리포터 테마 행사를 진행해요. 기초·색조 화장품부터 헤어·바디, 프래그런스, 식품, 취미용품까지 50여개 브랜드의 약 230종 제품이 참여해요. 올리브영N 성수와 대전·부산·제주 등 전국 13개 주요 거점 매장에서 팝업스토어를 운영해요.",
+    "description": "올리브영과 해리포터 협업에 50여개 브랜드가 참여해 화장품·헤어·바디케어·향수·식품·취미용품 등 약 230종의 상품을 출시해요. 올리브영N 성수에 호그와트 신년 연회장 콘셉트의 팝업스토어를 마련하고, 대전·부산·제주 등 전국 13개 주요 거점 매장에서도 팝업을 운영해요.",
     "affiliateUrl": "https://www.oliveyoung.co.kr",
     "imageUrl": null,
-    "sourceUrl": "https://www.seoulfn.com/news/articleView.html?idxno=646640",
+    "sourceUrl": "https://mobile.newsis.com/view/NISX20261224_0003923494",
     "isActive": true,
     "createdAt": "2026-12-25T05:50:40+09:00",
-    "updatedAt": "2026-12-25T05:50:40+09:00"
+    "updatedAt": "2026-12-28T05:38:33+09:00"
   },
   {
     "id": "coupang-2612-bonjuk-dongji-discount",
@@ -3573,7 +3573,7 @@
     "affiliateUrl": "https://www.lotteon.com",
     "imageUrl": null,
     "sourceUrl": "https://m.segye.com/view/20261226501437",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-27T12:14:57+09:00",
     "updatedAt": "2026-12-27T12:14:57+09:00"
   },
@@ -3609,7 +3609,7 @@
     "affiliateUrl": null,
     "imageUrl": null,
     "sourceUrl": "https://www.koreadaily.com/article/20261224180843054",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-27T20:13:44+09:00",
     "updatedAt": "2026-12-27T20:13:44+09:00"
   },
@@ -3627,7 +3627,7 @@
     "affiliateUrl": null,
     "imageUrl": null,
     "sourceUrl": "https://www.koreadaily.com/article/20261224180843054",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-27T20:13:44+09:00",
     "updatedAt": "2026-12-27T20:13:44+09:00"
   },
@@ -3645,7 +3645,7 @@
     "affiliateUrl": null,
     "imageUrl": null,
     "sourceUrl": "https://www.koreadaily.com/article/20261224180843054",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-27T20:13:44+09:00",
     "updatedAt": "2026-12-27T20:13:44+09:00"
   }
