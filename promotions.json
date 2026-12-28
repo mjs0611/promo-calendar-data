@@ -3243,7 +3243,7 @@
     "affiliateUrl": "https://www.kurly.com",
     "imageUrl": null,
     "sourceUrl": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516594",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-22T20:18:12+09:00",
     "updatedAt": "2026-12-27T11:33:19+09:00",
     "payMethod": null
