@@ -1029,13 +1029,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "올해 수능을 치른 수험생은 현대카드 컬처프로젝트 31 : 웨인 티보 전 티켓을 50% 할인된 가격에 구매할 수 있습니다. 혜택은 12월 31일까지 적용되며, 수험생 본인에 한해 적용됩니다. 공연 관람을 계획 중인 수험생이라면 할인 혜택을 꼭 활용하세요.",
+    "description": "올해 수능을 치른 수험생은 현대카드 컬처프로젝트 31 : 웨인 티보 전 티켓을 50% 할인된 가격에 살 수 있어요. 혜택은 12월 31일까지이고 동반 1인까지 받을 수 있어요.",
     "affiliateUrl": "https://www.hyundaicard.com",
     "imageUrl": null,
     "sourceUrl": "https://www.metroseoul.co.kr/article/20261119500345",
     "isActive": true,
     "createdAt": "2026-11-19T16:10:45+09:00",
-    "updatedAt": "2026-12-27T11:33:19+09:00",
+    "updatedAt": "2026-12-29T15:22:02+09:00",
     "payMethod": null
   },
   {
@@ -3140,7 +3140,7 @@
   },
   {
     "id": "naver-2612-hanaro-seollal-presale",
-    "title": "농협하나로마트 설 선물세트 네이버페이 결제 최대 50% 할인",
+    "title": "농협하나로마트 설 선물세트 행사카드·간편결제 최대 50% 할인",
     "platform": "NAVER",
     "category": "SHOPPING",
     "startDate": "2026-12-19T00:00:00+09:00",
@@ -3148,13 +3148,13 @@
     "discountRate": 50,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "전국 농협하나로마트 매장에서 설 선물세트를 사전예약하고 네이버페이 포인트·머니로 결제하면 상품별 최대 50% 할인받을 수 있어요. 구매 금액에 따라 농촌사랑상품권도 제공해요.",
+    "description": "전국 농협하나로마트 매장에서 설 선물세트를 사전예약하고 행사카드나 간편결제로 결제하면 상품별 최대 50% 할인받을 수 있어요. 행사카드는 NH, NHBC, 국민, 삼성, 롯데, BC, 하나, 우리, 전북이고 간편결제는 카카오페이 머니, 네이버페이 포인트·머니, 토스머니·계좌, 페이코 포인트예요. 구매 금액에 따라 농촌사랑상품권도 제공해요.",
     "affiliateUrl": null,
     "imageUrl": null,
     "sourceUrl": "https://www.news33.net/news/articleView.html?idxno=120040",
     "isActive": true,
     "createdAt": "2026-12-21T05:45:20+09:00",
-    "updatedAt": "2026-12-27T11:33:19+09:00",
+    "updatedAt": "2026-12-29T15:22:02+09:00",
     "payMethod": null
   },
   {
