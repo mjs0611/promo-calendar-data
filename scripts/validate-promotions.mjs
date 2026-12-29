@@ -72,6 +72,7 @@ data.forEach((p, i) => {
   if (p.affiliateUrl != null && !isUrl(p.affiliateUrl)) errors.push(`${at}: affiliateUrl 형식 오류`)
   if (typeof p.isActive !== 'boolean') errors.push(`${at}: isActive가 boolean이 아님`)
   if (p.payMethod != null && !PAY_METHODS.has(p.payMethod)) errors.push(`${at}: payMethod 허용 외 값`)
+  if (p.target != null && (typeof p.target !== 'string' || !p.target.trim() || p.target.length > 40)) errors.push(`${at}: target은 40자 이내 문자열이나 null`)
   for (const numField of ['minSpend', 'maxDiscountAmount']) {
     if (p[numField] != null && (typeof p[numField] !== 'number' || p[numField] <= 0)) {
       errors.push(`${at}: ${numField}는 양수 또는 null`)

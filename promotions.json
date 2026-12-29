@@ -2,6 +2,7 @@
   {
     "id": "hyundai-2608-naver-edition3",
     "title": "현대카드 네이버 에디션3 쇼핑 포인트 적립",
+    "target": "네이버 현대카드 에디션3 고객",
     "platform": "HYUNDAI_CARD",
     "category": "SHOPPING",
     "startDate": "2026-08-26T00:00:00+09:00",
@@ -20,6 +21,7 @@
   {
     "id": "toss-2609-haidilao-facepay",
     "title": "하이디라오 토스 페이스페이 첫 결제 2만원 할인",
+    "target": "토스 페이스페이로 처음 결제하는 고객",
     "platform": "TOSS",
     "category": "FOOD",
     "startDate": "2026-09-28T00:00:00+09:00",
@@ -39,6 +41,7 @@
   {
     "id": "shinhan-2610-eco-plan-parkbogum",
     "title": "신한카드 ECO Plan 박보검 콜라보 에디션 출시 혜택",
+    "target": "신한 ECO Plan 박보검 에디션 카드 고객",
     "platform": "SHINHAN_CARD",
     "category": "LIVING",
     "startDate": "2026-10-01T00:00:00+09:00",
@@ -58,6 +61,7 @@
   {
     "id": "kurly-2610-shinhan-card",
     "title": "컬리 신한카드 출시 기념 프로모션",
+    "target": "컬리 신한카드 고객",
     "platform": "KURLY",
     "category": "SHOPPING",
     "startDate": "2026-10-01T00:00:00+09:00",
@@ -77,6 +81,7 @@
   {
     "id": "kb-2610-kakaobank-cashback",
     "title": "카카오뱅크 더 체크카드 출시 및 캐시백 혜택",
+    "target": "카카오뱅크 더 체크카드 고객",
     "platform": "KB_CARD",
     "category": "SHOPPING",
     "startDate": "2026-10-14T00:00:00+09:00",
@@ -132,6 +137,7 @@
   {
     "id": "toss-2610-saengmacha-facepay",
     "title": "생마차 토스 페이스페이 할인",
+    "target": "토스 페이스페이 이용자(전에 써 봤다면 3,000원)",
     "platform": "TOSS",
     "category": "FOOD",
     "startDate": "2026-10-08T00:00:00+09:00",
@@ -511,6 +517,7 @@
   {
     "id": "coupang-2611-wow-card-rewards",
     "title": "쿠팡 와우카드 전월 실적 없이 3.5% 쿠팡캐시 적립",
+    "target": "쿠팡 와우카드 고객",
     "platform": "COUPANG",
     "category": "SHOPPING",
     "startDate": "2026-11-01T00:00:00+09:00",
@@ -548,6 +555,7 @@
   {
     "id": "toss-2610-facepay-20pct",
     "title": "토스 페이스페이 20% 적립 (하루 최대 2,000원)",
+    "target": "페이스페이 신규 이용자와 일부 기존 고객",
     "platform": "TOSS",
     "category": "SHOPPING",
     "startDate": "2026-10-26T00:00:00+09:00",
@@ -585,6 +593,7 @@
   {
     "id": "lotteon-2611-golfzon-digiloka",
     "title": "골프존X디지로카 골프존파크 30% 캐시백",
+    "target": "골프존X디지로카 카드 고객, 전월 실적 40만 원 이상",
     "platform": "LOTTEON",
     "category": "LIVING",
     "startDate": "2026-11-05T00:00:00+09:00",
@@ -694,6 +703,7 @@
   {
     "id": "shinhan-2611-wigive-tanggyoyo-coupon",
     "title": "신한은행 위기브 기부 땡겨요 할인쿠폰 최대 2만원",
+    "target": "위기브에서 협약 지자체에 기부한 사람",
     "platform": "SHINHAN_CARD",
     "category": "FOOD",
     "startDate": "2026-11-10T00:00:00+09:00",
@@ -804,6 +814,7 @@
   {
     "id": "musinsa-2611-checkin-event",
     "title": "무신사 체크인 이벤트 NFC 태그 스탬프 적립 혜택",
+    "target": "행사 매장에서 스탬프 10개를 모은 사람",
     "platform": "MUSINSA",
     "category": "FASHION",
     "startDate": "2026-11-01T00:00:00+09:00",
@@ -967,6 +978,7 @@
   {
     "id": "shinhan-2611-narasarang-lottegrs",
     "title": "신한나라사랑카드 롯데GRS 제휴 이벤트 (롯데리아·롯데잇츠)",
+    "target": "신한나라사랑카드를 새로 발급받는 고객",
     "platform": "SHINHAN_CARD",
     "category": "FOOD",
     "startDate": "2026-11-16T00:00:00+09:00",
@@ -1022,6 +1034,7 @@
   {
     "id": "hyundai-2611-culture-project31",
     "title": "현대카드 컬처프로젝트 31 : 웨인 티보 전 티켓 50% 할인",
+    "target": "올해 수능 수험생과 동반 1인",
     "platform": "HYUNDAI_CARD",
     "category": "TRAVEL",
     "startDate": "2026-11-19T00:00:00+09:00",
@@ -1077,6 +1090,7 @@
   {
     "id": "naver-2611-trinityair-suneung",
     "title": "트리니티항공 수험생·동반 1인 최대 25% 할인",
+    "target": "2027학년도 수능 수험생과 동반 1인",
     "platform": "NAVER",
     "category": "TRAVEL",
     "startDate": "2026-11-12T10:00:00+09:00",
@@ -1096,6 +1110,7 @@
   {
     "id": "naver-2611-estarair-suneung",
     "title": "이스타항공 수험생·동반 1명 국내선 25%·국제선 최대 10% 할인",
+    "target": "수능 수험생과 동반 1명",
     "platform": "NAVER",
     "category": "TRAVEL",
     "startDate": "2026-11-19T00:00:00+09:00",
@@ -1187,6 +1202,7 @@
   {
     "id": "naver-2611-apple-bts-student",
     "title": "네이버페이 애플 10대 학생할인 BTS 프로모션",
+    "target": "만 14세 이상 2007~2012년생",
     "platform": "NAVER",
     "category": "ELECTRONICS",
     "startDate": "2026-11-19T00:00:00+09:00",
@@ -1440,6 +1456,7 @@
   {
     "id": "lotteon-2611-tanggyoyo-coupon",
     "title": "롯데온 땡겨요 제휴 최대 1만3000원 할인 쿠폰",
+    "target": "땡겨요 앱에서 롯데온으로 들어온 고객",
     "platform": "LOTTEON",
     "category": "SHOPPING",
     "startDate": "2026-11-25T00:00:00+09:00",
@@ -1711,6 +1728,7 @@
   {
     "id": "shinhan_card-2612-gongcha-tops",
     "title": "공차 탑스클럽 회원 음료 30% 즉시 할인 쿠폰",
+    "target": "신한카드 탑스클럽 회원",
     "platform": "SHINHAN_CARD",
     "category": "FOOD",
     "startDate": "2026-12-01T00:00:00+09:00",
@@ -1730,6 +1748,7 @@
   {
     "id": "hyundai_card-2612-gongcha-mpoints",
     "title": "공차 매장 현대카드 M포인트 20% 사용",
+    "target": "M포인트가 있는 현대카드 고객",
     "platform": "HYUNDAI_CARD",
     "category": "FOOD",
     "startDate": "2026-12-01T00:00:00+09:00",
@@ -1749,6 +1768,7 @@
   {
     "id": "samsung_card-2612-gongcha-link",
     "title": "공차 삼성카드 LINK 7,000원 이상 결제 10% 할인",
+    "target": "모니모 앱에서 LINK를 연결한 삼성카드 고객",
     "platform": "SAMSUNG_CARD",
     "category": "FOOD",
     "startDate": "2026-12-01T00:00:00+09:00",
@@ -1786,6 +1806,7 @@
   {
     "id": "oliveyoung-2611-agoda-offline-coupon",
     "title": "아고다 제휴 숙소 예약 외국인 올리브영 매장 5% 할인 쿠폰",
+    "target": "아고다에서 제휴 숙소를 예약한 외국인",
     "platform": "OLIVEYOUNG",
     "category": "BEAUTY",
     "startDate": "2026-11-30T00:00:00+09:00",
@@ -1805,6 +1826,7 @@
   {
     "id": "oliveyoung-2611-agoda-global-coupon",
     "title": "아고다 제휴 숙소 예약 외국인 올리브영 글로벌몰 15% 할인 쿠폰",
+    "target": "아고다에서 제휴 숙소를 예약한 외국인",
     "platform": "OLIVEYOUNG",
     "category": "BEAUTY",
     "startDate": "2026-11-30T00:00:00+09:00",
@@ -1950,6 +1972,7 @@
   {
     "id": "shinhan-2612-soltravel-check-event",
     "title": "신한 SOL트래블 체크카드 연말 이벤트 마이신한포인트 3만P 추첨",
+    "target": "신한 SOL트래블 체크카드 고객 중 추첨",
     "platform": "SHINHAN_CARD",
     "category": "SHOPPING",
     "startDate": "2026-12-01T00:00:00+09:00",
@@ -2059,6 +2082,7 @@
   {
     "id": "yogiyo-2612-ttobongichicken-discount",
     "title": "또봉이통닭 요기요 전 메뉴 3,000원 할인",
+    "target": null,
     "platform": "YOGIYO",
     "category": "FOOD",
     "startDate": "2026-12-01T00:00:00+09:00",
@@ -2132,6 +2156,7 @@
   {
     "id": "ssg-2612-ncdigitech-giftcard",
     "title": "엔씨디지텍 삼성 AI 구독 상품권 2만원 증정 이벤트",
+    "target": "삼성 AI 구독 대상 가전을 사고 상품평을 쓴 고객",
     "platform": "SSG",
     "category": "ELECTRONICS",
     "startDate": "2026-12-01T00:00:00+09:00",
@@ -2151,6 +2176,7 @@
   {
     "id": "naver-2612-bc-mytag-samsungpay",
     "title": "네이버플러스 스토어 BC카드 '마이태그' 삼성페이 결제 할인",
+    "target": "행사 은행의 BC 개인카드 고객",
     "platform": "NAVER",
     "category": "SHOPPING",
     "startDate": "2026-12-07T00:00:00+09:00",
@@ -2188,6 +2214,7 @@
   {
     "id": "coupang-2612-wowcard-3rd-anniversary",
     "title": "쿠팡 와우카드 출시 3주년 고객 감사 행사",
+    "target": "쿠팡 와우카드 고객 중 추첨",
     "platform": "COUPANG",
     "category": "SHOPPING",
     "startDate": "2026-12-14T00:00:00+09:00",
@@ -2225,6 +2252,7 @@
   {
     "id": "oliveyoung-2612-sounatural-award-set",
     "title": "쏘내추럴 픽서 올리브영 어워즈 수상 기념 한정 기획세트",
+    "target": null,
     "platform": "OLIVEYOUNG",
     "category": "BEAUTY",
     "startDate": "2026-12-06T00:00:00+09:00",
@@ -2244,6 +2272,7 @@
   {
     "id": "kb-2612-kakaobank-travel-check",
     "title": "카카오뱅크 트래블 체크카드 출시 기념 최대 30달러 캐시백",
+    "target": "카카오뱅크 트래블 체크카드 고객",
     "platform": "KB_CARD",
     "category": "TRAVEL",
     "startDate": "2026-12-07T00:00:00+09:00",
@@ -2389,6 +2418,7 @@
   {
     "id": "baemin-2612-hansot-discount",
     "title": "한솥도시락 배달의민족 3,000원 할인 쿠폰",
+    "target": null,
     "platform": "BAEMIN",
     "category": "FOOD",
     "startDate": "2026-12-10T00:00:00+09:00",
@@ -2444,6 +2474,7 @@
   {
     "id": "shinhan-2612-daegu-tanggyoyo-welcome",
     "title": "신한 땡겨요 대구 서비스 개시 기념 웰컴 쿠폰팩",
+    "target": "대구 땡겨요 신규 가입자와 재주문 고객",
     "platform": "SHINHAN_CARD",
     "category": "FOOD",
     "startDate": "2026-12-10T00:00:00+09:00",
@@ -2535,6 +2566,7 @@
   {
     "id": "cuckoo-2612-year-end-thanksgiving",
     "title": "쿠쿠몰 2026 연말감사제 가전 최대 73% 할인",
+    "target": null,
     "platform": "COUPANG",
     "category": "ELECTRONICS",
     "startDate": "2026-12-11T00:00:00+09:00",
@@ -2608,6 +2640,7 @@
   {
     "id": "naver-2612-starbucks-double-green",
     "title": "스타벅스 네이버페이 '더블 그린 페스타' 20% 포인트 적립",
+    "target": null,
     "platform": "NAVER",
     "category": "FOOD",
     "startDate": "2026-12-11T00:00:00+09:00",
@@ -2754,6 +2787,7 @@
   {
     "id": "coupang-2612-super-eats-festival",
     "title": "쿠팡이츠 슈퍼이츠 페스티벌 와우회원 최대 1만원 할인",
+    "target": "쿠팡 와우회원",
     "platform": "COUPANG",
     "category": "FOOD",
     "startDate": "2026-12-14T00:00:00+09:00",
@@ -2900,6 +2934,7 @@
   {
     "id": "musinsa-2612-used-festival",
     "title": "무신사 유즈드 페스티벌 최대 90% 할인",
+    "target": null,
     "platform": "MUSINSA",
     "category": "FASHION",
     "startDate": "2026-12-21T00:00:00+09:00",
@@ -2919,6 +2954,7 @@
   {
     "id": "coupang-2612-nobrand-grand-open",
     "title": "쿠팡이츠 노브랜드 그랜드 오픈 프로모션",
+    "target": null,
     "platform": "COUPANG",
     "category": "SHOPPING",
     "startDate": "2026-12-17T00:00:00+09:00",
@@ -2938,6 +2974,7 @@
   {
     "id": "ssg-2612-seoll-set-5pct",
     "title": "신세계몰 설 선물세트 사전예약 최대 60% 할인",
+    "target": null,
     "platform": "SSG",
     "category": "SHOPPING",
     "startDate": "2026-12-28T00:00:00+09:00",
@@ -2956,6 +2993,7 @@
   {
     "id": "lg-2612-ellashow",
     "title": "LG전자 베스트샵 엘라쇼 가전 교체 혜택",
+    "target": null,
     "platform": "SSG",
     "category": "ELECTRONICS",
     "startDate": "2026-12-18T00:00:00+09:00",
@@ -3029,6 +3067,7 @@
   {
     "id": "toss-2612-applepay-cashback",
     "title": "토스뱅크 애플페이 첫 결제 캐시백",
+    "target": "토스뱅크 카드로 애플페이를 처음 쓰는 고객",
     "platform": "TOSS",
     "category": "SHOPPING",
     "startDate": "2026-12-18T00:00:00+09:00",
@@ -3067,6 +3106,7 @@
   {
     "id": "naver-2612-t-money-charge",
     "title": "네이버페이 머니로 교통카드 첫 충전 1000원 쿠폰",
+    "target": "모바일티머니에서 네이버페이로 처음 충전하는 사람",
     "platform": "NAVER",
     "category": "LIVING",
     "startDate": "2026-12-01T00:00:00+09:00",
@@ -3104,6 +3144,7 @@
   {
     "id": "shinhan-2612-super-sol-cashback",
     "title": "신한 슈퍼SOL 결제 포인트 환급 이벤트",
+    "target": "슈퍼SOL에 등록한 신한 개인카드 고객 중 추첨",
     "platform": "SHINHAN_CARD",
     "category": "LIVING",
     "startDate": "2026-12-01T00:00:00+09:00",
@@ -3141,6 +3182,7 @@
   {
     "id": "naver-2612-hanaro-seollal-presale",
     "title": "농협하나로마트 설 선물세트 행사카드·간편결제 최대 50% 할인",
+    "target": "행사카드나 지정 간편결제로 사는 고객",
     "platform": "NAVER",
     "category": "SHOPPING",
     "startDate": "2026-12-19T00:00:00+09:00",
@@ -3271,6 +3313,7 @@
   {
     "id": "baemin-2612-generalidea-fashion",
     "title": "제너럴아이디어 배민 입점 최대 64% 할인",
+    "target": null,
     "platform": "BAEMIN",
     "category": "FASHION",
     "startDate": "2026-12-22T00:00:00+09:00",
@@ -3308,6 +3351,7 @@
   {
     "id": "oliveyoung-2612-korea-grand-sale",
     "title": "올리브영 코리아그랜드세일 5% 할인",
+    "target": "외국인 관광객",
     "platform": "OLIVEYOUNG",
     "category": "BEAUTY",
     "startDate": "2026-12-23T00:00:00+09:00",
@@ -3327,6 +3371,7 @@
   {
     "id": "ssg-2612-himart-npay-discount",
     "title": "하이마트 Npay 1만 원 이상 결제 15% 즉시 할인",
+    "target": null,
     "platform": "SSG",
     "category": "ELECTRONICS",
     "startDate": "2026-12-01T00:00:00+09:00",
@@ -3346,6 +3391,7 @@
   {
     "id": "ssg-2612-33rd-anniversary-sale",
     "title": "이마트 창립 33주년 2차 할인 행사 최대 50% 할인",
+    "target": null,
     "platform": "SSG",
     "category": "SHOPPING",
     "startDate": "2026-12-24T00:00:00+09:00",
@@ -3365,6 +3411,7 @@
   {
     "id": "ssg-2612-ssg7club-week",
     "title": "SSG닷컴 쓱7클럽 위크 홈파티 먹거리 최대 50% 할인",
+    "target": "쓱7클럽 회원",
     "platform": "SSG",
     "category": "FOOD",
     "startDate": "2026-12-24T00:00:00+09:00",
@@ -3437,6 +3484,7 @@
   {
     "id": "naver-2612-korea-grand-sale",
     "title": "네이버 지도 '2027 코리아그랜드세일' 체험 상품 최대 99% 할인",
+    "target": "외국인 관광객 대상 행사",
     "platform": "NAVER",
     "category": "TRAVEL",
     "startDate": "2026-12-23T00:00:00+09:00",
@@ -3455,6 +3503,7 @@
   {
     "id": "lotteon-2612-seoll-set-50pct",
     "title": "롯데온 설 선물세트 사전예약 최대 50% 할인",
+    "target": null,
     "platform": "LOTTEON",
     "category": "SHOPPING",
     "startDate": "2026-12-28T00:00:00+09:00",
@@ -3491,6 +3540,7 @@
   {
     "id": "baemin-2612-baskinrobbins-31day",
     "title": "배스킨라빈스 31데이 사전예약 할인",
+    "target": null,
     "platform": "BAEMIN",
     "category": "FOOD",
     "startDate": "2026-12-24T00:00:00+09:00",
@@ -3581,6 +3631,7 @@
   {
     "id": "coupang-2612-travel-year-end-sale",
     "title": "쿠팡트래블 연말결산 세일 숙박·티켓 특가",
+    "target": null,
     "platform": "COUPANG",
     "category": "TRAVEL",
     "startDate": "2026-12-28T00:00:00+09:00",
@@ -3599,6 +3650,7 @@
   {
     "id": "shinhan-2612-nexen-tire-cashback",
     "title": "넥센타이어 신한카드 30만원 결제 17만원 캐시백",
+    "target": "6개월간 신한카드를 안 쓴 지정 카드 신규 발급 고객",
     "platform": "SHINHAN_CARD",
     "category": "LIVING",
     "startDate": "2026-11-16T00:00:00+09:00",
@@ -3618,6 +3670,7 @@
   {
     "id": "coupang-2612-rocketpay-stamp",
     "title": "쿠팡 로켓페이 편의점 결제 스탬프 적립 1만원 쿠팡캐시",
+    "target": null,
     "platform": "COUPANG",
     "category": "FOOD",
     "startDate": "2026-12-29T00:00:00+09:00",
@@ -3636,6 +3689,7 @@
   {
     "id": "kb-2612-marathon-card-event",
     "title": "KB 마라톤카드 신규 발급 출전권 및 연회비 캐시백",
+    "target": "KB 마라톤카드 신규 발급 고객(기존 고객은 추첨)",
     "platform": "KB_CARD",
     "category": "TRAVEL",
     "startDate": "2026-12-29T00:00:00+09:00",
