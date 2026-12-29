@@ -3340,7 +3340,8 @@
     "sourceUrl": "https://dazabi.com/gesipan/fc_forum/view.php?id=1644",
     "isActive": true,
     "createdAt": "2026-12-24T16:13:51+09:00",
-    "updatedAt": "2026-12-26T05:51:45+09:00"
+    "updatedAt": "2026-12-29T15:21:03+09:00",
+    "payMethod": "네이버페이"
   },
   {
     "id": "ssg-2612-33rd-anniversary-sale",
@@ -3611,7 +3612,8 @@
     "sourceUrl": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726236",
     "isActive": true,
     "createdAt": "2026-12-29T12:26:30+09:00",
-    "updatedAt": "2026-12-29T12:26:30+09:00"
+    "updatedAt": "2026-12-29T15:21:03+09:00",
+    "payMethod": "신한카드"
   },
   {
     "id": "coupang-2612-rocketpay-stamp",
