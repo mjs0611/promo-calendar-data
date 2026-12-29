@@ -3598,7 +3598,7 @@
   },
   {
     "id": "shinhan-2612-nexen-tire-cashback",
-    "title": "넥센타이어 신한카드 30만원 결제 17만원 환급",
+    "title": "넥센타이어 신한카드 30만원 결제 17만원 캐시백",
     "platform": "SHINHAN_CARD",
     "category": "LIVING",
     "startDate": "2026-11-16T00:00:00+09:00",
@@ -3612,7 +3612,7 @@
     "sourceUrl": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726236",
     "isActive": true,
     "createdAt": "2026-12-29T12:26:30+09:00",
-    "updatedAt": "2026-12-29T15:21:03+09:00",
+    "updatedAt": "2026-12-29T15:46:10+09:00",
     "payMethod": "신한카드"
   },
   {
