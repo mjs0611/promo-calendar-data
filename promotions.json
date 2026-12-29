@@ -3588,13 +3588,13 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "하이캐슬리조트, 인천 제이앤파크 호텔 등 숙박 상품과 롯데월드 어드벤처, 휘닉스 파크 리프트권 등 테마파크 이용권을 특가에 만나볼 수 있어요.",
-    "affiliateUrl": "https://travel.coupang.com",
+    "description": "쿠팡트래블에서 연말연시 여행 특가 행사를 진행해요. 숙박 1박 4만4100원부터, 티켓 1인 7100원부터 예약할 수 있어요. 테마파크, 스파, 겨울레포츠 등 다양한 티켓과 숙박 상품을 만나볼 수 있어요.",
+    "affiliateUrl": "https://www.coupang.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.kdfnews.com/news/articleView.html?idxno=192835",
+    "sourceUrl": "https://www.dailian.co.kr/news/view/1732444/%EC%BF%A0%ED%8C%A1%ED%8A%B8%EB%9E%98%EB%B8%94-%E2%80%982026-%EC%97%B0%EB%A7%90-%EA%B2%B0%EC%82%B0-%EC%84%B8%EC%9D%BC-2026",
     "isActive": true,
     "createdAt": "2026-12-28T20:18:55+09:00",
-    "updatedAt": "2026-12-28T20:18:55+09:00"
+    "updatedAt": "2026-12-29T16:37:52+09:00"
   },
   {
     "id": "shinhan-2612-nexen-tire-cashback",
@@ -3641,14 +3641,14 @@
     "startDate": "2026-12-29T00:00:00+09:00",
     "endDate": "2027-01-22T23:59:59+09:00",
     "discountRate": null,
-    "minSpend": null,
+    "minSpend": 50000,
     "maxDiscountAmount": null,
-    "description": "KB 마라톤카드를 신규 발급받아 1건 이상 이용하면 선착순 1,000명에게 2027 고양하프마라톤 출전권을 드려요. 직전 6개월간 이용 실적이 없는 고객은 연회비 100%를 캐시백으로 돌려받아요.",
+    "description": "KB 마라톤카드 신규 발급 시 선착순 1000명에게 '2027 고양하프마라톤' 출전권을 제공해요. 기존 보유 고객이 5만원 이상 이용하면 추첨으로 출전권을 더 받을 수 있어요. 6개월간 이용 실적이 없는 고객이 발급 후 1건 이상 이용하면 연회비 100%를 캐시백으로 돌려줘요.",
     "affiliateUrl": "https://www.kbcard.com",
     "imageUrl": null,
-    "sourceUrl": "http://www.choicenews.co.kr/news/articleView.html?idxno=174405",
+    "sourceUrl": "https://www.newswhoplus.com/news/articleView.html?idxno=78324",
     "isActive": true,
     "createdAt": "2026-12-29T12:26:30+09:00",
-    "updatedAt": "2026-12-29T12:26:30+09:00"
+    "updatedAt": "2026-12-29T16:37:52+09:00"
   }
 ]
