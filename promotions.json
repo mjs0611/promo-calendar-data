@@ -1492,24 +1492,6 @@
     "updatedAt": "2026-11-26T20:12:27+09:00"
   },
   {
-    "id": "toss-2611-jadamchicken-facepay",
-    "title": "자담치킨 토스 페이스페이 페페데이 20% 할인",
-    "platform": "TOSS",
-    "category": "FOOD",
-    "startDate": "2026-11-26T00:00:00+09:00",
-    "endDate": "2026-11-27T23:59:59+09:00",
-    "discountRate": 20,
-    "minSpend": null,
-    "maxDiscountAmount": 10000,
-    "description": "토스 페이스페이 결제가 가능한 자담치킨 가맹점에서 결제하면 20% 할인받을 수 있어요. 할인 한도는 1인당 최대 1만원이고, 방문 포장 시 가맹점별 포장 할인도 함께 받을 수 있어요. 예산이 소진되면 행사를 일찍 마치며, 참여 매장은 토스 앱에서 확인할 수 있어요.",
-    "affiliateUrl": "https://toss.im",
-    "imageUrl": null,
-    "sourceUrl": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5087779",
-    "isActive": false,
-    "createdAt": "2026-11-26T16:17:09+09:00",
-    "updatedAt": "2026-11-28T05:47:16+09:00"
-  },
-  {
     "id": "oliveyoung-2611-projectsleep-olysale",
     "title": "프로젝트슬립 올리브영 올영세일 베개·침구 쿠폰",
     "platform": "OLIVEYOUNG",
@@ -2578,7 +2560,7 @@
     "affiliateUrl": "https://www.cuckoo.co.kr",
     "imageUrl": null,
     "sourceUrl": "https://www.thedailypost.kr/news/articleView.html?idxno=117874",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-11T16:19:24+09:00",
     "updatedAt": "2026-12-27T11:33:19+09:00",
     "payMethod": null
@@ -2947,7 +2929,7 @@
     "affiliateUrl": "https://www.musinsa.com",
     "imageUrl": null,
     "sourceUrl": "https://www.wolyo.co.kr/news/articleView.html?idxno=322326",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-17T20:17:17+09:00",
     "updatedAt": "2026-12-27T11:33:19+09:00",
     "payMethod": null
@@ -3404,7 +3386,7 @@
     "affiliateUrl": "https://www.ssg.com",
     "imageUrl": null,
     "sourceUrl": "http://www.inews24.com/view/9991213",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-24T16:13:51+09:00",
     "updatedAt": "2026-12-27T11:33:19+09:00",
     "payMethod": null
@@ -3424,7 +3406,7 @@
     "affiliateUrl": "https://www.ssg.com",
     "imageUrl": null,
     "sourceUrl": "https://m.segye.com/view/20261226501437",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-24T20:17:49+09:00",
     "updatedAt": "2026-12-27T12:14:57+09:00"
   },
@@ -3553,7 +3535,7 @@
     "affiliateUrl": null,
     "imageUrl": null,
     "sourceUrl": "https://www.diarypoint.com/news/articleView.html?idxno=8770",
-    "isActive": true,
+    "isActive": false,
     "createdAt": "2026-12-27T20:13:44+09:00",
     "updatedAt": "2026-12-27T20:13:44+09:00"
   },
@@ -3706,5 +3688,24 @@
     "isActive": true,
     "createdAt": "2026-12-29T12:26:30+09:00",
     "updatedAt": "2026-12-30T20:15:47+09:00"
+  },
+  {
+    "id": "toss-2612-touslesjours-qr-discount",
+    "title": "뚜레쥬르 토스페이 QR결제 3만원 이상 1만5000원 즉시 할인",
+    "platform": "TOSS",
+    "category": "FOOD",
+    "startDate": "2026-12-31T00:00:00+09:00",
+    "endDate": "2026-12-31T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": 30000,
+    "maxDiscountAmount": 15000,
+    "target": null,
+    "description": "토스페이 현장 결제가 가능한 뚜레쥬르 매장에서 토스페이 QR로 3만 원 이상 결제하면 1만5000원을 즉시 할인받을 수 있어요. 혜택은 1인 1회 적용되며, 결제 금액이 늘어나도 최대 할인 금액은 1만5000원이에요.",
+    "affiliateUrl": "https://toss.im",
+    "imageUrl": null,
+    "sourceUrl": "https://www.ggilbo.com/news/articleView.html?idxno=1202689",
+    "isActive": true,
+    "createdAt": "2026-12-31T05:39:30+09:00",
+    "updatedAt": "2026-12-31T05:39:30+09:00"
   }
 ]
