@@ -2677,21 +2677,22 @@
   },
   {
     "id": "shinhan-2612-nh-overseas-cashback",
-    "title": "NH농협카드 해외 결제 10% 캐시백 이벤트",
+    "title": "NH농협카드 NH pay 새해 맞이 선물 이벤트",
     "platform": "SHINHAN_CARD",
-    "category": "TRAVEL",
-    "startDate": "2026-12-07T00:00:00+09:00",
-    "endDate": "2027-01-03T23:59:59+09:00",
+    "category": "LIVING",
+    "startDate": "2026-12-22T00:00:00+09:00",
+    "endDate": "2027-01-15T23:59:59+09:00",
     "discountRate": null,
-    "minSpend": null,
+    "minSpend": 50000,
     "maxDiscountAmount": null,
-    "description": "NH농협 개인 신용·체크카드 이용자가 해외 온·오프라인 가맹점에서 결제 시 이용금액의 10%를 최대 5만원까지 캐시백으로 돌려받아요. NH농협카드 홈페이지나 NH페이 이벤트 페이지에서 응모해야 하며, 비씨카드와 선불·기프트·법인카드는 제외돼요.",
-    "affiliateUrl": "https://www.nhcard.com",
+    "target": null,
+    "description": "NH농협 개인카드를 보유한 NH pay 회원이 이벤트 페이지에서 응모한 뒤 합산 5만원 이상 결제하면 참여할 수 있어요. 경품별로 100명씩 총 200명을 추첨해 모바일 쿠폰을 발송해요.",
+    "affiliateUrl": "https://www.nhpay.com",
     "imageUrl": null,
-    "sourceUrl": "https://news.tf.co.kr/read/economy/2400068.htm",
-    "isActive": false,
+    "sourceUrl": "https://www.m-i.kr/news/articleView.html?idxno=2036271",
+    "isActive": true,
     "createdAt": "2026-12-13T20:14:35+09:00",
-    "updatedAt": "2026-12-13T20:14:35+09:00"
+    "updatedAt": "2026-12-30T20:15:47+09:00"
   },
   {
     "id": "naver-2612-starbucks-qr-discount",
@@ -3620,13 +3621,14 @@
     "discountRate": null,
     "minSpend": null,
     "maxDiscountAmount": 7000000,
-    "description": "TV, 냉장고, 세탁건조기 등 가전과 스마트폰, 태블릿, PC까지 총 23개 품목이 대상이에요. 두 가지 이상 품목을 함께 구매하면 품목 수에 따라 삼성전자 포인트를 지급하고, 최대 700만원 상당의 혜택을 받을 수 있어요. 갤럭시 Z 폴드8 울트라, 갤럭시 S26 시리즈 등 스마트폰 구매 시 삼성 케어플러스 2개월 무료 이용 혜택도 제공해요.",
+    "target": null,
+    "description": "삼성전자 23개 품목 대상 2개 이상 구매 시 최대 700만원 상당 포인트를 받을 수 있어요. 갤럭시 Z 폴드8 울트라, S26 시리즈 등 최신 스마트폰도 혜택 대상에 포함돼요. 삼성스토어와 삼성닷컴 혼수·입주 고객은 구매 금액별로 20만~80만 포인트를 추가로 받아요.",
     "affiliateUrl": "https://www.samsungcard.co.kr",
     "imageUrl": null,
-    "sourceUrl": "https://www.newscape.co.kr/news/articleView.html?idxno=126792",
+    "sourceUrl": "https://www.womentimes.co.kr/news/articleView.html?idxno=109162",
     "isActive": true,
     "createdAt": "2026-12-28T20:18:55+09:00",
-    "updatedAt": "2026-12-29T20:19:56+09:00"
+    "updatedAt": "2026-12-30T20:15:47+09:00"
   },
   {
     "id": "coupang-2612-travel-year-end-sale",
@@ -3689,20 +3691,20 @@
   {
     "id": "kb-2612-marathon-card-event",
     "title": "KB 마라톤카드 신규 발급 출전권 및 연회비 캐시백",
-    "target": "KB 마라톤카드 신규 발급 고객(기존 고객은 추첨)",
     "platform": "KB_CARD",
-    "category": "TRAVEL",
+    "category": "LIVING",
     "startDate": "2026-12-29T00:00:00+09:00",
     "endDate": "2027-01-22T23:59:59+09:00",
     "discountRate": null,
-    "minSpend": 50000,
+    "minSpend": null,
     "maxDiscountAmount": null,
-    "description": "KB 마라톤카드 신규 발급 시 선착순 1000명에게 '2027 고양하프마라톤' 출전권을 제공해요. 기존 보유 고객이 5만원 이상 이용하면 추첨으로 출전권을 더 받을 수 있어요. 6개월간 이용 실적이 없는 고객이 발급 후 1건 이상 이용하면 연회비 100%를 캐시백으로 돌려줘요.",
+    "target": "KB 마라톤카드 신규 발급 고객(기존 고객은 추첨)",
+    "description": "KB 마라톤카드 신규 발급 고객에게 2027 고양하프마라톤 출전권을 선착순 1000명에게 제공해요. 행사 직전 6개월간 이용 실적이 없는 고객이 발급 후 1건 이상 이용하면 연회비 100%를 캐시백으로 돌려줘요.",
     "affiliateUrl": "https://www.kbcard.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.newswhoplus.com/news/articleView.html?idxno=78324",
+    "sourceUrl": "https://www.m-i.kr/news/articleView.html?idxno=2036271",
     "isActive": true,
     "createdAt": "2026-12-29T12:26:30+09:00",
-    "updatedAt": "2026-12-29T16:37:52+09:00"
+    "updatedAt": "2026-12-30T20:15:47+09:00"
   }
 ]
