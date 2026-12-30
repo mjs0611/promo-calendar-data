@@ -3660,13 +3660,13 @@
     "discountRate": null,
     "minSpend": 300000,
     "maxDiscountAmount": 170000,
-    "description": "넥스트레벨 몰에서 30만 원 이상 일시불 결제 시 17만 원을 한 번 환급해 드려요. 직전 6개월간 신한카드 이용 실적이 없는 고객이 지정 카드를 발급받아 참여할 수 있어요.",
+    "description": "최근 6개월간 신한카드 이용 실적이 없는 고객이 온라인으로 신한 RPM 플래티넘샵을 발급받고 넥스트레벨 몰에서 30만 원 이상 일시불 결제하면 17만 원을 2027년 1월 29일 이후 카드대금에서 차감해요. 직전 12개월 내 다른 이용 프로그램 이벤트 참여자와 카드센터·고객센터·설계사·직원 추천을 통한 발급은 제외돼요.",
     "affiliateUrl": "https://www.shinhan.com",
     "imageUrl": null,
-    "sourceUrl": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726236",
+    "sourceUrl": "https://www.nexentire.com/kr/media/news/1283181_1224.php",
     "isActive": true,
     "createdAt": "2026-12-29T12:26:30+09:00",
-    "updatedAt": "2026-12-29T15:46:10+09:00",
+    "updatedAt": "2026-12-31T00:29:10+09:00",
     "payMethod": "신한카드"
   },
   {
