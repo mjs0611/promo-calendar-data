@@ -922,24 +922,6 @@
     "updatedAt": "2026-11-17T12:27:49+09:00"
   },
   {
-    "id": "baemin-2611-coca-cola-hangut",
-    "title": "배달의민족 한그릇 × 코카-콜라 겨울 프로모션",
-    "platform": "BAEMIN",
-    "category": "FOOD",
-    "startDate": "2026-11-16T00:00:00+09:00",
-    "endDate": "2026-11-29T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "BHC, 피자헛, KFC 등 13개 브랜드에서 코카-콜라가 포함된 한그릇 세트 메뉴를 만나보세요. 매일 오전 11시 선착순 700명에게 1,000원 할인 쿠폰을 지급하며, 주문 고객 중 추첨으로 제주신화월드 숙박권도 증정합니다.",
-    "affiliateUrl": "https://www.baemin.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.etnews.com/20261118000061",
-    "isActive": false,
-    "createdAt": "2026-11-18T12:25:25+09:00",
-    "updatedAt": "2026-11-18T12:25:25+09:00"
-  },
-  {
     "id": "shinhan-2611-narasarang-lottegrs",
     "title": "신한나라사랑카드 롯데GRS 제휴 이벤트 (롯데리아·롯데잇츠)",
     "target": "신한나라사랑카드를 새로 발급받는 고객",
@@ -3710,5 +3692,24 @@
     "isActive": true,
     "createdAt": "2027-01-01T05:40:43+09:00",
     "updatedAt": "2027-01-01T05:40:43+09:00"
+  },
+  {
+    "id": "baemin-2612-chogatjib-50pct",
+    "title": "처갓집양념치킨 배달의민족 반값딜 50% 할인",
+    "platform": "BAEMIN",
+    "category": "FOOD",
+    "startDate": "2026-12-31T00:00:00+09:00",
+    "endDate": "2026-12-31T23:59:59+09:00",
+    "discountRate": 50,
+    "minSpend": null,
+    "maxDiscountAmount": null,
+    "target": null,
+    "description": "배달의민족 앱에서 처갓집양념치킨 반값딜로 50% 할인해요. 본사 판매가 2만1000원 기준 1만500원이 빠져요. 사용 선착순으로 제공되니 하루 동안 빠르게 확인해 보세요.",
+    "affiliateUrl": "https://www.baemin.com",
+    "imageUrl": null,
+    "sourceUrl": "https://www.wikitree.co.kr/articles/1187972",
+    "isActive": false,
+    "createdAt": "2027-01-01T16:14:31+09:00",
+    "updatedAt": "2027-01-01T16:14:31+09:00"
   }
 ]
