@@ -1528,24 +1528,6 @@
     "updatedAt": "2026-11-28T20:15:07+09:00"
   },
   {
-    "id": "ssg-2611-weekend-fresh-sale",
-    "title": "이마트 주말 장보기 할인전 딸기·한우·생활용품 특가",
-    "platform": "SSG",
-    "category": "FOOD",
-    "startDate": "2026-11-28T00:00:00+09:00",
-    "endDate": "2026-11-29T23:59:59+09:00",
-    "discountRate": null,
-    "minSpend": null,
-    "maxDiscountAmount": null,
-    "description": "신세계포인트 적립 고객에게 딸기 500g 한 팩당 6,000원, 'KING 빠삭 후라이드 치킨' 4,000원 할인을 제공합니다. 국내산 냉장 삼겹살·목심은 100g당 2,280원에 판매되며, 브랜드 한우는 포인트 적립 시 30% 할인됩니다.",
-    "affiliateUrl": "https://www.ssg.com",
-    "imageUrl": null,
-    "sourceUrl": "https://www.thepowernews.co.kr/view.php?ud=202611290906145280de3f0aa1be_7",
-    "isActive": false,
-    "createdAt": "2026-11-29T12:12:45+09:00",
-    "updatedAt": "2026-11-29T12:12:45+09:00"
-  },
-  {
     "id": "shinhan_card-2612-gongcha-tops",
     "title": "공차 탑스클럽 회원 음료 16종 30% 할인 쿠폰",
     "platform": "SHINHAN_CARD",
@@ -3716,5 +3698,24 @@
     "isActive": true,
     "createdAt": "2027-01-02T05:44:09+09:00",
     "updatedAt": "2027-01-02T05:44:09+09:00"
+  },
+  {
+    "id": "kb-2701-prime-check-cashback",
+    "title": "KB PRIME 체크카드 출시 기념 5,000원 캐시백",
+    "platform": "KB_CARD",
+    "category": "SHOPPING",
+    "startDate": "2026-12-23T00:00:00+09:00",
+    "endDate": "2027-01-31T23:59:59+09:00",
+    "discountRate": null,
+    "minSpend": 20000,
+    "maxDiscountAmount": 5000,
+    "target": null,
+    "description": "KB PRIME 체크카드 출시 이벤트로 2만원 이상 이용 시 5,000원 캐시백을 받을 수 있어요. 선착순 1만명 한정이며, Visa 브랜드 카드 결제만 인정해요.",
+    "affiliateUrl": "https://www.kbcard.com",
+    "imageUrl": null,
+    "sourceUrl": "https://rabbitbro.tistory.com/476",
+    "isActive": true,
+    "createdAt": "2027-01-02T12:12:41+09:00",
+    "updatedAt": "2027-01-02T12:12:41+09:00"
   }
 ]
